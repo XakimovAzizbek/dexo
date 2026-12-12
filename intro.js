@@ -182,6 +182,88 @@
     flies.appendChild(fragFly);
   }
 
+  /* ---------- Tovush (WebAudio — tashqi fayl kerak emas) ---------- */
+  var AC = window.AudioContext || window.webkitAudioContext;
+  var ac = null, master = null, noiseBuf = null;
+
+  function initAudio() {
+    if (!AC) return;
+    try {
+      if (!ac) {
+        ac = new AC();
+        master = ac.createGain();
+        master.gain.value = 0.6;
+        master.connect(ac.destination);
+        var len = ac.sampleRate * 2;
+        noiseBuf = ac.createBuffer(1, len, ac.sampleRate);
+        var d = noiseBuf.getChannelData(0);
+        for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      }
+      if (ac.state === 'suspended') ac.resume();
+    } catch (e) { ac = null; }
+  }
+
+  // oddiy ohang
+  function tone(freq, t, dur, type, vol, slideTo) {
+    if (!ac) return;
+    try {
+      var T = ac.currentTime + (t || 0);
+      var o = ac.createOscillator(), g = ac.createGain();
+      o.type = type || 'sine';
+      o.frequency.setValueAtTime(freq, T);
+      if (slideTo) o.frequency.exponentialRampToValueAtTime(slideTo, T + dur);
+      g.gain.setValueAtTime(0.0001, T);
+      g.gain.exponentialRampToValueAtTime(vol, T + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, T + dur);
+      o.connect(g); g.connect(master);
+      o.start(T); o.stop(T + dur + 0.05);
+    } catch (e) {}
+  }
+
+  // shamol / "vush" ovozi (filtrlangan shovqin)
+  function sweep(t, dur, f0, f1, vol, q) {
+    if (!ac || !noiseBuf) return;
+    try {
+      var T = ac.currentTime + (t || 0);
+      var src = ac.createBufferSource();
+      src.buffer = noiseBuf; src.loop = true;
+      var f = ac.createBiquadFilter();
+      f.type = 'bandpass'; f.Q.value = q || 1;
+      f.frequency.setValueAtTime(f0, T);
+      f.frequency.exponentialRampToValueAtTime(f1, T + dur);
+      var g = ac.createGain();
+      g.gain.setValueAtTime(0.0001, T);
+      g.gain.exponentialRampToValueAtTime(vol, T + dur * 0.4);
+      g.gain.exponentialRampToValueAtTime(0.0001, T + dur);
+      src.connect(f); f.connect(g); g.connect(master);
+      src.start(T); src.stop(T + dur + 0.05);
+    } catch (e) {}
+  }
+
+  var sfx = {
+    click:  function () { tone(1400, 0, 0.06, 'square', 0.07, 300); tone(180, 0, 0.12, 'sine', 0.25, 70); },
+    lid:    function () {                       // noutbuk qopqog‘i ochilishi
+      sweep(0, 1.4, 160, 650, 0.22, 4);
+      tone(130, 0, 1.3, 'sawtooth', 0.03, 210);
+      tone(85, 1.4, 0.3, 'sine', 0.5, 40);      // qopqoq to‘xtagandagi "tak"
+    },
+    chime:  function () {                       // ekran yonishi
+      [523.25, 659.25, 783.99, 1046.5].forEach(function (f, i) {
+        tone(f, i * 0.11, 1.0, 'sine', 0.17);
+        tone(f * 2, i * 0.11, 0.5, 'triangle', 0.04);
+      });
+      tone(60, 0, 0.9, 'sine', 0.18, 45);
+    },
+    whoosh: function (dur) { sweep(0, dur, 300, 3200, 0.55, 1.1); tone(70, 0, dur, 'sine', 0.12, 160); },
+    shimmer: function () {                      // bosh sahifa ochilishi
+      [1318.5, 1568, 1975.5, 2637].forEach(function (f, i) { tone(f, i * 0.07, 0.7, 'sine', 0.09); });
+    }
+  };
+
+  function buzz(ms) {
+    try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {}
+  }
+
   /* ---------- Yordamchi: vaqtli ishlar ---------- */
   function after(ms, fn) {
     timers.push(setTimeout(fn, reduce ? Math.min(ms, 60) : ms));
@@ -212,6 +294,7 @@
     if (ended) return;
     ended = true;
     clearTimers();
+    if (started) sfx.shimmer();
     intro.classList.add('done');
     root.classList.remove('intro-lock');
     window.scrollTo(0, 0);
@@ -227,6 +310,8 @@
   function run() {
     if (started || ended) return;
     started = true;
+    initAudio();
+    sfx.click();
     intro.classList.add('activated');
 
     if (reduce) {
@@ -238,10 +323,12 @@
     if (mode() === 'phone') {
       // 1) telefon to‘g‘rilanadi va ekran yonadi
       intro.classList.add('straight');
-      after(350, function () { intro.classList.add('on'); });
+      buzz(25);
+      after(350, function () { intro.classList.add('on'); sfx.chime(); buzz(45); });
       // 2) ekran yaqinlashadi
       after(1500, function () {
         intro.classList.add('flat');
+        sfx.whoosh(1.5);
         zoomTo(phoneScr, 1500);
       });
       // 3) bosh sahifa
@@ -249,13 +336,15 @@
     } else {
       // 1) qopqoq ochiladi
       intro.classList.add('open');
+      sfx.lid();
       // 2) ekran yonadi
-      after(1150, function () { intro.classList.add('on'); });
+      after(1150, function () { intro.classList.add('on'); sfx.chime(); });
       // 3) kamera ekranga to‘g‘ri tomon buriladi
       after(2050, function () { intro.classList.add('align'); });
       // 4) ekran butun oynaga moslashadi
       after(3200, function () {
         intro.classList.add('flat');
+        sfx.whoosh(1.6);
         zoomTo(laptopScr, 1600);
       });
       // 5) bosh sahifa
