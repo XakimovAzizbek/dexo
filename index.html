@@ -2,17 +2,153 @@
 <html lang="uz">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>DEXO — Brend va Loyihalar</title>
 <meta name="description" content="DEXO — kelajakni yaratuvchi loyihalar brendi. DEXO GTA, DEXO WEB va boshqa loyihalar." />
+
+<!-- Kirish sahnasi: sahifa yuklanishidan oldin holatni aniqlaydi (miltillashsiz) -->
+<script>
+(function () {
+  var d = document.documentElement, skip = false;
+  try {
+    // #hash bilan yoki shu saytning ichki sahifasidan qaytilganda kirish sahnasi ko‘rsatilmaydi
+    if (location.hash) skip = true;
+    if (document.referrer && new URL(document.referrer).origin === location.origin) skip = true;
+  } catch (e) {}
+  if (skip) d.classList.add('no-intro'); else d.classList.add('intro-lock');
+
+  var w = innerWidth, h = innerHeight;
+  var coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  d.setAttribute('data-dev', ((Math.min(w, h) < 700 && coarse) || w < 700) ? 'phone' : 'laptop');
+
+  // Himoya: intro.js yuklanmasa, sayt qulflanib qolmasin
+  setTimeout(function () {
+    if (!window.__introReady) {
+      d.classList.add('no-intro');
+      d.classList.remove('intro-lock');
+    }
+  }, 4000);
+})();
+</script>
+<noscript><style>#intro{display:none !important}html.intro-lock,html.intro-lock body{overflow:auto !important}</style></noscript>
+
 <link rel="stylesheet" href="index.css" />
 <link rel="stylesheet" href="page.css" />
+<link rel="stylesheet" href="intro.css" />
 
 <!-- Yandex Autoplacement 20508043 -->
 <script src="https://yandex.ru/ads/system/context.js" async></script>
 <script data-page-id="20508043" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
 </head>
 <body>
+
+  <!-- ============ KIRISH SAHNASI ============ -->
+  <div id="intro" aria-label="DEXO kirish sahnasi">
+    <div id="world">
+
+      <!-- Osmon -->
+      <canvas id="stars"></canvas>
+      <div class="milky"></div>
+      <div class="nebula n1"></div>
+      <div class="nebula n2"></div>
+      <div class="nebula n3"></div>
+
+      <div class="planet saturn"><span class="ring back"></span><span class="ring front"></span></div>
+      <div class="planet mars"></div>
+      <div class="planet neptune"></div>
+      <div class="planet moon"></div>
+      <div class="planet violet"></div>
+
+      <!-- Yashil o‘tloq -->
+      <div class="horizon"></div>
+      <div class="meadow">
+        <div class="hill h1"></div>
+        <div class="hill h2"></div>
+        <div class="hill h3"></div>
+        <div class="grass g-back" id="grassBack"></div>
+      </div>
+
+      <!-- TELEFON (tik turadi) -->
+      <div class="device phone" id="phone" role="button" tabindex="0" aria-label="Telefon ekranini yoqish">
+        <div class="dev-shadow"></div>
+        <div class="dev-glow"></div>
+        <div class="p-stand"></div>
+        <div class="phone-3d">
+          <div class="phone-body">
+            <i class="pbtn pb-1"></i><i class="pbtn pb-2"></i><i class="pbtn pb-3"></i><i class="pbtn pb-4"></i>
+            <div class="phone-bezel">
+              <div class="screen" id="phoneScreen">
+                <div class="island"></div>
+                <div class="scr-glare"></div>
+                <div class="scr-flash"></div>
+                <div class="scr-content">
+                  <div class="scr-orb o1"></div>
+                  <div class="scr-orb o2"></div>
+                  <div class="scr-logo">DEXO</div>
+                  <div class="scr-sub">Kelajakni yaratuvchi loyihalar brendi</div>
+                  <div class="scr-btns"><span class="b1">Loyihalarni ko‘rish</span><span class="b2">Batafsil</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tap-ring"></div>
+        <div class="tap-ring r2"></div>
+      </div>
+
+      <!-- NOUTBUK (yopiq turadi, bosilganda ochiladi) -->
+      <div class="device laptop" id="laptop" role="button" tabindex="0" aria-label="Noutbukni ochish va ekranni yoqish">
+        <div class="dev-shadow"></div>
+        <div class="dev-glow"></div>
+        <div class="lap-stage">
+          <!-- taglik -->
+          <div class="lap-top">
+            <div class="keys"></div>
+            <div class="pad"></div>
+          </div>
+          <div class="lap-front"></div>
+          <div class="lap-side l"></div>
+          <div class="lap-side r"></div>
+
+          <!-- qopqoq -->
+          <div class="lap-hinge">
+            <div class="lap-lid">
+              <div class="lid-front">
+                <div class="cam-dot"></div>
+                <div class="screen" id="laptopScreen">
+                  <div class="scr-glare"></div>
+                  <div class="scr-flash"></div>
+                  <div class="scr-content">
+                    <div class="scr-orb o1"></div>
+                    <div class="scr-orb o2"></div>
+                    <div class="scr-logo">DEXO</div>
+                    <div class="scr-sub">Kelajakni yaratuvchi loyihalar brendi</div>
+                    <div class="scr-btns"><span class="b1">Loyihalarni ko‘rish</span><span class="b2">Batafsil</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="lid-back"><span class="lid-logo">DEXO</span></div>
+              <div class="lid-edge t"></div>
+              <div class="lid-edge l"></div>
+              <div class="lid-edge r"></div>
+            </div>
+          </div>
+        </div>
+        <div class="tap-ring"></div>
+        <div class="tap-ring r2"></div>
+      </div>
+
+      <!-- Old qator o‘t va chivinlar (qurilma oldida) -->
+      <div class="grass g-front" id="grassFront"></div>
+      <div class="flies" id="flies"></div>
+    </div>
+
+    <div class="hint">
+      <span class="h-phone">👆 Telefonni bosing — ekran yonadi</span>
+      <span class="h-laptop">👆 Kompyuterni bosing — ekran yonadi</span>
+    </div>
+    <button class="skip" id="introSkip" type="button">O‘tkazib yuborish ›</button>
+  </div>
 
   <!-- NAVBAR -->
   <nav>
@@ -91,5 +227,6 @@
   </footer>
 
   <script src="index.js"></script>
+  <script src="intro.js"></script>
 </body>
 </html>
