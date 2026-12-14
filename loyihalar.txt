@@ -13,10 +13,10 @@ tavsif: ⚔️🌎 Flag Battle Royale 🏁 All nations enter the ring – only o
 rasm: https://dexo.dpdns.org/FlagBattlebot.png
 link: https://t.me/Flag_Battle_bot/flag_battle
 
-nom: Avee player
+nom: Dexo player
 tavsif: AVEE Player: a web-based music player featuring beautiful visualizers. Includes effects such as shaking in sync with the bass, flashes, glitches, shockwaves, particles, and laser beams. 4 different visualizers and 6 color themes Sound effects: Bass Boost, Phonk Drive, Slowed + Reverb, Nightcore, 8D Playlist, shuffle, and repeat functions Record and save videos with visualizers in MP4 format
-rasm: https://dexo.dpdns.org/aveeplayer.jpg
-link: https://player.dexo.dpdns.org/
+rasm: https://dexo.dpdns.org/dexo-player.png
+link: https://apkpure.com/p/com.dexo.player
 
 nom: DexoLive
 tavsif: DexoLive — jonli efir va tasodifiy video muloqot ilovasi. Google orqali kiring, efir boshlang yoki boshqalarning efirlarini tomosha qiling. Tomoshabinlar soni, layk, jonli chat, efirga qo‘shilish so‘rovi va yuz effektlari (toj, ko‘zoynak, mo‘ylov, mushuk quloqlari) mavjud. Telefon uchun ilova sifatida o‘rnatish mumkin.
