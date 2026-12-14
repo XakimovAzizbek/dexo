@@ -22,3 +22,8 @@ nom: DexoLive
 tavsif: DexoLive — jonli efir va tasodifiy video muloqot ilovasi. Google orqali kiring, efir boshlang yoki boshqalarning efirlarini tomosha qiling. Tomoshabinlar soni, layk, jonli chat, efirga qo‘shilish so‘rovi va yuz effektlari (toj, ko‘zoynak, mo‘ylov, mushuk quloqlari) mavjud. Telefon uchun ilova sifatida o‘rnatish mumkin.
 rasm: dexolive.png
 link: https://live.dexo.dpdns.org
+
+nom: DexoGram
+tavsif: 🚀 DexoGram — Muloqotning yangi avlodi! DexoGram — do‘stlar bilan suhbatlashish, guruhlarga qo‘shilish, kanallarni kuzatish va zamonaviy imkoniyatlardan foydalanish uchun yaratilgan messenjer. ✨ ASOSIY IMKONIYATLAR: 💬 Chatlar — do‘stlaringiz bilan muloqot qiling. 📸 Hikoyalar — o‘z lahzalaringizni ulashing. 👥 Guruhlar — boshqa foydalanuvchilar bilan suhbatlashing. 📢 Kanallar — yangiliklar va qiziqarli ma'lumotlarni kuzating. 🤖 Botlar — turli bot xizmatlaridan foydalaning. 🧠 DexoGram AI — shaxsiy chatlarda avtomatik javob berish imkoniyati. 🌐 Ichki brauzer — havolalarni ilova ichida oching. 👤 Profil — shaxsiy hisobingizni boshqaring. ⚙️ Sozlamalar — ilovani o‘zingizga moslashtiring. 🌙 Dark Mode — zamonaviy qorong‘i interfeys. 💙 NIMA UCHUN DEXOGRAM? • Zamonaviy va qulay dizayn. • Muloqot uchun bir nechta imkoniyat. • Shaxsiy sozlamalar. • AI yordamida avtomatik javob funksiyasi. 📲 DEXOGRAM — Muloqotning yangi avlodi! Biz bilan bog‘laning: https://t.me/DexoGram_app
+rasm: dexogram.png
+link: https://apkpure.com/p/com.dexogram.org
