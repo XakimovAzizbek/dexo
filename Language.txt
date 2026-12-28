@@ -1,0 +1,3 @@
+EN: Yes
+UZ: Ha
+RU: Да
