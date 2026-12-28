@@ -1,3 +1,2395 @@
 EN: Yes
 UZ: Ha
 RU: Да
+
+EN: No
+UZ: Yoʻq
+RU: Нет
+
+EN: Hello
+UZ: Salom
+RU: Привет
+
+EN: Hi
+UZ: Salom
+RU: Привет
+
+EN: Good morning
+UZ: Xayrli tong
+RU: Доброе утро
+
+EN: Good afternoon
+UZ: Xayrli kun
+RU: Добрый день
+
+EN: Good evening
+UZ: Xayrli kech
+RU: Добрый вечер
+
+EN: Good night
+UZ: Xayrli tun
+RU: Спокойной ночи
+
+EN: Goodbye
+UZ: Xayr
+RU: До свидания
+
+EN: See you soon
+UZ: Koʻrishguncha
+RU: До скорой встречи
+
+EN: Welcome
+UZ: Xush kelibsiz
+RU: Добро пожаловать
+
+EN: Thank you
+UZ: Rahmat
+RU: Спасибо
+
+EN: Thanks
+UZ: Rahmat
+RU: Спасибо
+
+EN: Please
+UZ: Iltimos
+RU: Пожалуйста
+
+EN: You're welcome
+UZ: Arzimaydi
+RU: Не за что
+
+EN: Sorry
+UZ: Kechirasiz
+RU: Извините
+
+EN: How are you?
+UZ: Qalaysiz?
+RU: Как дела?
+
+EN: I'm fine
+UZ: Yaxshiman
+RU: У меня всё хорошо
+
+EN: Have a nice day
+UZ: Kuningiz xayrli oʻtsin
+RU: Хорошего дня
+
+EN: Good luck
+UZ: Omad
+RU: Удачи
+
+EN: Congratulations
+UZ: Tabriklaymiz
+RU: Поздравляем
+
+EN: Happy birthday
+UZ: Tugʻilgan kuningiz bilan
+RU: С днём рождения
+
+EN: Happy New Year
+UZ: Yangi yilingiz bilan
+RU: С Новым годом
+
+EN: Happy holidays
+UZ: Bayramingiz muborak
+RU: С праздником
+
+EN: New post
+UZ: Yangi post
+RU: Новый пост
+
+EN: News
+UZ: Yangiliklar
+RU: Новости
+
+EN: Latest news
+UZ: Soʻnggi yangiliklar
+RU: Последние новости
+
+EN: Breaking news
+UZ: Tezkor xabar
+RU: Срочные новости
+
+EN: Important
+UZ: Muhim
+RU: Важно
+
+EN: Attention
+UZ: Diqqat
+RU: Внимание
+
+EN: Announcement
+UZ: Eʼlon
+RU: Объявление
+
+EN: Update
+UZ: Yangilanish
+RU: Обновление
+
+EN: New update
+UZ: Yangi yangilanish
+RU: Новое обновление
+
+EN: Update available
+UZ: Yangilanish mavjud
+RU: Доступно обновление
+
+EN: New version
+UZ: Yangi versiya
+RU: Новая версия
+
+EN: Download
+UZ: Yuklab olish
+RU: Скачать
+
+EN: Download now
+UZ: Hozir yuklab oling
+RU: Скачайте сейчас
+
+EN: Install
+UZ: Oʻrnatish
+RU: Установить
+
+EN: Subscribe
+UZ: Obuna boʻling
+RU: Подпишитесь
+
+EN: Subscribe to our channel
+UZ: Kanalimizga obuna boʻling
+RU: Подпишитесь на наш канал
+
+EN: Join
+UZ: Qoʻshilish
+RU: Присоединиться
+
+EN: Join our group
+UZ: Guruhimizga qoʻshiling
+RU: Присоединяйтесь к нашей группе
+
+EN: Share
+UZ: Ulashish
+RU: Поделиться
+
+EN: Share with friends
+UZ: Doʻstlaringizga ulashing
+RU: Поделитесь с друзьями
+
+EN: Read more
+UZ: Batafsil oʻqish
+RU: Читать далее
+
+EN: Watch now
+UZ: Hozir tomosha qiling
+RU: Смотрите сейчас
+
+EN: Click here
+UZ: Bu yerga bosing
+RU: Нажмите здесь
+
+EN: Link
+UZ: Havola
+RU: Ссылка
+
+EN: Free
+UZ: Bepul
+RU: Бесплатно
+
+EN: Sale
+UZ: Chegirma
+RU: Распродажа
+
+EN: Price
+UZ: Narxi
+RU: Цена
+
+EN: Sold
+UZ: Sotildi
+RU: Продано
+
+EN: For sale
+UZ: Sotiladi
+RU: Продаётся
+
+EN: Contest
+UZ: Tanlov
+RU: Конкурс
+
+EN: Winner
+UZ: Gʻolib
+RU: Победитель
+
+EN: Results
+UZ: Natijalar
+RU: Результаты
+
+EN: Today
+UZ: Bugun
+RU: Сегодня
+
+EN: Tomorrow
+UZ: Ertaga
+RU: Завтра
+
+EN: Yesterday
+UZ: Kecha
+RU: Вчера
+
+EN: Coming soon
+UZ: Tez orada
+RU: Скоро
+
+EN: Soon
+UZ: Tez orada
+RU: Скоро
+
+EN: Done
+UZ: Tayyor
+RU: Готово
+
+EN: OK
+UZ: Xoʻp
+RU: Хорошо
+
+EN: Cancel
+UZ: Bekor qilish
+RU: Отмена
+
+EN: Confirm
+UZ: Tasdiqlash
+RU: Подтвердить
+
+EN: Continue
+UZ: Davom etish
+RU: Продолжить
+
+EN: Back
+UZ: Orqaga
+RU: Назад
+
+EN: Next
+UZ: Keyingi
+RU: Далее
+
+EN: Start
+UZ: Boshlash
+RU: Начать
+
+EN: Stop
+UZ: Toʻxtatish
+RU: Остановить
+
+EN: Help
+UZ: Yordam
+RU: Помощь
+
+EN: Settings
+UZ: Sozlamalar
+RU: Настройки
+
+EN: Menu
+UZ: Menyu
+RU: Меню
+
+EN: Search
+UZ: Qidirish
+RU: Поиск
+
+EN: Language
+UZ: Til
+RU: Язык
+
+EN: Choose a language
+UZ: Tilni tanlang
+RU: Выберите язык
+
+EN: Please wait
+UZ: Iltimos, kuting
+RU: Пожалуйста, подождите
+
+EN: Loading
+UZ: Yuklanmoqda
+RU: Загрузка
+
+EN: Success
+UZ: Muvaffaqiyatli
+RU: Успешно
+
+EN: Error
+UZ: Xatolik
+RU: Ошибка
+
+EN: Try again
+UZ: Qayta urinib koʻring
+RU: Попробуйте ещё раз
+
+EN: Not found
+UZ: Topilmadi
+RU: Не найдено
+
+EN: Access denied
+UZ: Ruxsat berilmadi
+RU: Доступ запрещён
+
+EN: Send your message
+UZ: Xabaringizni yuboring
+RU: Отправьте ваше сообщение
+
+EN: Message sent
+UZ: Xabar yuborildi
+RU: Сообщение отправлено
+
+EN: I love you
+UZ: Seni yaxshi koʻraman
+RU: Я тебя люблю
+
+EN: I don't know
+UZ: Bilmayman
+RU: Я не знаю
+
+EN: I understand
+UZ: Tushundim
+RU: Я понимаю
+
+EN: Of course
+UZ: Albatta
+RU: Конечно
+
+EN: Maybe
+UZ: Balki
+RU: Может быть
+
+EN: Very good
+UZ: Juda yaxshi
+RU: Очень хорошо
+
+EN: Great
+UZ: Ajoyib
+RU: Отлично
+
+EN: Wait
+UZ: Kuting
+RU: Подождите
+
+EN: Now
+UZ: Hozir
+RU: Сейчас
+
+EN: Later
+UZ: Keyinroq
+RU: Позже
+
+EN: Always
+UZ: Doim
+RU: Всегда
+
+EN: Never
+UZ: Hech qachon
+RU: Никогда
+
+EN: Question
+UZ: Savol
+RU: Вопрос
+
+EN: Answer
+UZ: Javob
+RU: Ответ
+
+EN: Questions and answers
+UZ: Savol-javoblar
+RU: Вопросы и ответы
+
+EN: Ask a question
+UZ: Savol bering
+RU: Задайте вопрос
+
+EN: Write to us
+UZ: Bizga yozing
+RU: Напишите нам
+
+EN: Contact us
+UZ: Biz bilan bogʻlaning
+RU: Свяжитесь с нами
+
+EN: Contact admin
+UZ: Admin bilan bogʻlanish
+RU: Связаться с админом
+
+EN: Our channel
+UZ: Bizning kanal
+RU: Наш канал
+
+EN: Our group
+UZ: Bizning guruh
+RU: Наша группа
+
+EN: Our bot
+UZ: Bizning bot
+RU: Наш бот
+
+EN: Rules
+UZ: Qoidalar
+RU: Правила
+
+EN: Group rules
+UZ: Guruh qoidalari
+RU: Правила группы
+
+EN: No spam
+UZ: Spam taqiqlanadi
+RU: Спам запрещён
+
+EN: No advertising
+UZ: Reklama taqiqlanadi
+RU: Реклама запрещена
+
+EN: Advertising
+UZ: Reklama
+RU: Реклама
+
+EN: Support
+UZ: Qoʻllab-quvvatlash
+RU: Поддержка
+
+EN: Information
+UZ: Maʼlumot
+RU: Информация
+
+EN: About us
+UZ: Biz haqimizda
+RU: О нас
+
+EN: Video
+UZ: Video
+RU: Видео
+
+EN: New video
+UZ: Yangi video
+RU: Новое видео
+
+EN: Photo
+UZ: Rasm
+RU: Фото
+
+EN: Music
+UZ: Musiqa
+RU: Музыка
+
+EN: Movie
+UZ: Kino
+RU: Фильм
+
+EN: Game
+UZ: Oʻyin
+RU: Игра
+
+EN: Lesson
+UZ: Dars
+RU: Урок
+
+EN: New lesson
+UZ: Yangi dars
+RU: Новый урок
+
+EN: Part 1
+UZ: 1-qism
+RU: Часть 1
+
+EN: Part 2
+UZ: 2-qism
+RU: Часть 2
+
+EN: To be continued
+UZ: Davomi bor
+RU: Продолжение следует
+
+EN: The end
+UZ: Tamom
+RU: Конец
+
+EN: Vote
+UZ: Ovoz bering
+RU: Голосуйте
+
+EN: Poll
+UZ: Soʻrovnoma
+RU: Опрос
+
+EN: Comment
+UZ: Izoh qoldiring
+RU: Оставьте комментарий
+
+EN: Write in the comments
+UZ: Izohlarda yozing
+RU: Напишите в комментариях
+
+EN: What do you think?
+UZ: Siz nima deb oʻylaysiz?
+RU: Что вы думаете?
+
+EN: Don't miss it
+UZ: Oʻtkazib yubormang
+RU: Не пропустите
+
+EN: Stay with us
+UZ: Biz bilan qoling
+RU: Оставайтесь с нами
+
+EN: Follow us
+UZ: Bizni kuzatib boring
+RU: Следите за нами
+
+EN: Turn on notifications
+UZ: Bildirishnomalarni yoqing
+RU: Включите уведомления
+
+EN: Discount
+UZ: Chegirma
+RU: Скидка
+
+EN: New arrival
+UZ: Yangi mahsulot
+RU: Новое поступление
+
+EN: In stock
+UZ: Sotuvda bor
+RU: В наличии
+
+EN: Out of stock
+UZ: Sotuvda yoʻq
+RU: Нет в наличии
+
+EN: Order now
+UZ: Hozir buyurtma bering
+RU: Закажите сейчас
+
+EN: Delivery
+UZ: Yetkazib berish
+RU: Доставка
+
+EN: Free delivery
+UZ: Bepul yetkazib berish
+RU: Бесплатная доставка
+
+EN: Payment
+UZ: Toʻlov
+RU: Оплата
+
+EN: Buy
+UZ: Sotib olish
+RU: Купить
+
+EN: Sell
+UZ: Sotish
+RU: Продать
+
+EN: Job vacancy
+UZ: Boʻsh ish oʻrni
+RU: Вакансия
+
+EN: Weather
+UZ: Ob-havo
+RU: Погода
+
+EN: Sport
+UZ: Sport
+RU: Спорт
+
+EN: Technology
+UZ: Texnologiya
+RU: Технологии
+
+EN: Have a nice weekend
+UZ: Dam olish kunlari xayrli oʻtsin
+RU: Хороших выходных
+
+EN: Blessed Friday
+UZ: Juma muborak
+RU: Благословенной пятницы
+
+EN: Eid Mubarak
+UZ: Hayit muborak
+RU: С праздником Ид
+
+EN: Enter your name
+UZ: Ismingizni kiriting
+RU: Введите ваше имя
+
+EN: Enter your phone number
+UZ: Telefon raqamingizni kiriting
+RU: Введите ваш номер телефона
+
+EN: Send a photo
+UZ: Rasm yuboring
+RU: Отправьте фото
+
+EN: Choose an option
+UZ: Variantni tanlang
+RU: Выберите вариант
+
+EN: Main menu
+UZ: Asosiy menyu
+RU: Главное меню
+
+EN: My profile
+UZ: Mening profilim
+RU: Мой профиль
+
+EN: Balance
+UZ: Balans
+RU: Баланс
+
+EN: Monday
+UZ: Dushanba
+RU: Понедельник
+
+EN: Tuesday
+UZ: Seshanba
+RU: Вторник
+
+EN: Wednesday
+UZ: Chorshanba
+RU: Среда
+
+EN: Thursday
+UZ: Payshanba
+RU: Четверг
+
+EN: Friday
+UZ: Juma
+RU: Пятница
+
+EN: Saturday
+UZ: Shanba
+RU: Суббота
+
+EN: Sunday
+UZ: Yakshanba
+RU: Воскресенье
+
+EN: January
+UZ: Yanvar
+RU: Январь
+
+EN: February
+UZ: Fevral
+RU: Февраль
+
+EN: March
+UZ: Mart
+RU: Март
+
+EN: April
+UZ: Aprel
+RU: Апрель
+
+EN: May
+UZ: May
+RU: Май
+
+EN: June
+UZ: Iyun
+RU: Июнь
+
+EN: July
+UZ: Iyul
+RU: Июль
+
+EN: August
+UZ: Avgust
+RU: Август
+
+EN: September
+UZ: Sentabr
+RU: Сентябрь
+
+EN: October
+UZ: Oktabr
+RU: Октябрь
+
+EN: November
+UZ: Noyabr
+RU: Ноябрь
+
+EN: December
+UZ: Dekabr
+RU: Декабрь
+
+EN: Spring
+UZ: Bahor
+RU: Весна
+
+EN: Summer
+UZ: Yoz
+RU: Лето
+
+EN: Autumn
+UZ: Kuz
+RU: Осень
+
+EN: Winter
+UZ: Qish
+RU: Зима
+
+EN: Happy Women's Day
+UZ: Xalqaro xotin-qizlar kuni bilan
+RU: С 8 Марта
+
+EN: Happy Teacher's Day
+UZ: Oʻqituvchilar kuni bilan
+RU: С Днём учителя
+
+EN: Happy Independence Day
+UZ: Mustaqillik bayrami muborak
+RU: С Днём независимости
+
+EN: Happy Navruz
+UZ: Navroʻz muborak
+RU: С праздником Навруз
+
+EN: Ramadan Mubarak
+UZ: Ramazon muborak
+RU: С наступлением Рамадана
+
+EN: Best wishes
+UZ: Ezgu tilaklar bilan
+RU: С наилучшими пожеланиями
+
+EN: Get well soon
+UZ: Tezroq sogʻayib keting
+RU: Выздоравливайте скорее
+
+EN: Enjoy your meal
+UZ: Yoqimli ishtaha
+RU: Приятного аппетита
+
+EN: Have a good trip
+UZ: Oq yoʻl
+RU: Счастливого пути
+
+EN: Take care
+UZ: Oʻzingizni asrang
+RU: Берегите себя
+
+EN: I miss you
+UZ: Sizni sogʻindim
+RU: Я скучаю по вам
+
+EN: Nice to meet you
+UZ: Tanishganimdan xursandman
+RU: Приятно познакомиться
+
+EN: What is your name?
+UZ: Ismingiz nima?
+RU: Как вас зовут?
+
+EN: Where are you?
+UZ: Qayerdasiz?
+RU: Где вы?
+
+EN: How much is it?
+UZ: Narxi qancha?
+RU: Сколько это стоит?
+
+EN: What time is it?
+UZ: Soat necha?
+RU: Который час?
+
+EN: Are you sure?
+UZ: Ishonchingiz komilmi?
+RU: Вы уверены?
+
+EN: No problem
+UZ: Muammo yoʻq
+RU: Без проблем
+
+EN: Not now
+UZ: Hozir emas
+RU: Не сейчас
+
+EN: I agree
+UZ: Roziman
+RU: Я согласен
+
+EN: I disagree
+UZ: Qoʻshilmayman
+RU: Я не согласен
+
+EN: Really?
+UZ: Rostdanmi?
+RU: Правда?
+
+EN: Why?
+UZ: Nega?
+RU: Почему?
+
+EN: When?
+UZ: Qachon?
+RU: Когда?
+
+EN: Good job
+UZ: Barakalla
+RU: Молодец
+
+EN: Beautiful
+UZ: Chiroyli
+RU: Красиво
+
+EN: Interesting
+UZ: Qiziqarli
+RU: Интересно
+
+EN: Funny
+UZ: Kulgili
+RU: Смешно
+
+EN: Book
+UZ: Kitob
+RU: Книга
+
+EN: School
+UZ: Maktab
+RU: Школа
+
+EN: University
+UZ: Universitet
+RU: Университет
+
+EN: Work
+UZ: Ish
+RU: Работа
+
+EN: Family
+UZ: Oila
+RU: Семья
+
+EN: Friends
+UZ: Doʻstlar
+RU: Друзья
+
+EN: Health
+UZ: Salomatlik
+RU: Здоровье
+
+EN: Food
+UZ: Taom
+RU: Еда
+
+EN: Recipe
+UZ: Retsept
+RU: Рецепт
+
+EN: Travel
+UZ: Sayohat
+RU: Путешествия
+
+EN: Money
+UZ: Pul
+RU: Деньги
+
+EN: Business
+UZ: Biznes
+RU: Бизнес
+
+EN: Education
+UZ: Taʼlim
+RU: Образование
+
+EN: Science
+UZ: Fan
+RU: Наука
+
+EN: History
+UZ: Tarix
+RU: История
+
+EN: Nature
+UZ: Tabiat
+RU: Природа
+
+EN: Cars
+UZ: Avtomobillar
+RU: Автомобили
+
+EN: Phones
+UZ: Telefonlar
+RU: Телефоны
+
+EN: Online
+UZ: Onlayn
+RU: Онлайн
+
+EN: Live stream
+UZ: Jonli efir
+RU: Прямой эфир
+
+EN: We are live
+UZ: Jonli efirdamiz
+RU: Мы в прямом эфире
+
+EN: Open
+UZ: Ochiq
+RU: Открыто
+
+EN: Closed
+UZ: Yopiq
+RU: Закрыто
+
+EN: We are open
+UZ: Biz ishlayapmiz
+RU: Мы открыты
+
+EN: Day off
+UZ: Dam olish kuni
+RU: Выходной
+
+EN: Working hours
+UZ: Ish vaqti
+RU: Время работы
+
+EN: Address
+UZ: Manzil
+RU: Адрес
+
+EN: Phone number
+UZ: Telefon raqami
+RU: Номер телефона
+
+EN: One
+UZ: Bir
+RU: Один
+
+EN: Two
+UZ: Ikki
+RU: Два
+
+EN: Three
+UZ: Uch
+RU: Три
+
+EN: Four
+UZ: Toʻrt
+RU: Четыре
+
+EN: Five
+UZ: Besh
+RU: Пять
+
+EN: Six
+UZ: Olti
+RU: Шесть
+
+EN: Seven
+UZ: Yetti
+RU: Семь
+
+EN: Eight
+UZ: Sakkiz
+RU: Восемь
+
+EN: Nine
+UZ: Toʻqqiz
+RU: Девять
+
+EN: Ten
+UZ: Oʻn
+RU: Десять
+
+EN: Red
+UZ: Qizil
+RU: Красный
+
+EN: Blue
+UZ: Koʻk
+RU: Синий
+
+EN: Green
+UZ: Yashil
+RU: Зелёный
+
+EN: Yellow
+UZ: Sariq
+RU: Жёлтый
+
+EN: White
+UZ: Oq
+RU: Белый
+
+EN: Black
+UZ: Qora
+RU: Чёрный
+
+EN: Mother
+UZ: Ona
+RU: Мама
+
+EN: Father
+UZ: Ota
+RU: Папа
+
+EN: Brother
+UZ: Aka-uka
+RU: Брат
+
+EN: Sister
+UZ: Opa-singil
+RU: Сестра
+
+EN: Children
+UZ: Bolalar
+RU: Дети
+
+EN: Teacher
+UZ: Oʻqituvchi
+RU: Учитель
+
+EN: Student
+UZ: Talaba
+RU: Студент
+
+EN: Doctor
+UZ: Shifokor
+RU: Врач
+
+EN: Water
+UZ: Suv
+RU: Вода
+
+EN: Bread
+UZ: Non
+RU: Хлеб
+
+EN: Tea
+UZ: Choy
+RU: Чай
+
+EN: Coffee
+UZ: Qahva
+RU: Кофе
+
+EN: House
+UZ: Uy
+RU: Дом
+
+EN: City
+UZ: Shahar
+RU: Город
+
+EN: Country
+UZ: Mamlakat
+RU: Страна
+
+EN: World
+UZ: Dunyo
+RU: Мир
+
+EN: Car
+UZ: Mashina
+RU: Машина
+
+EN: Phone
+UZ: Telefon
+RU: Телефон
+
+EN: Computer
+UZ: Kompyuter
+RU: Компьютер
+
+EN: Internet
+UZ: Internet
+RU: Интернет
+
+EN: Application
+UZ: Ilova
+RU: Приложение
+
+EN: Website
+UZ: Veb-sayt
+RU: Сайт
+
+EN: Password
+UZ: Parol
+RU: Пароль
+
+EN: Login
+UZ: Kirish
+RU: Вход
+
+EN: Log out
+UZ: Chiqish
+RU: Выйти
+
+EN: Sign up
+UZ: Roʻyxatdan oʻtish
+RU: Регистрация
+
+EN: Save
+UZ: Saqlash
+RU: Сохранить
+
+EN: Delete
+UZ: Oʻchirish
+RU: Удалить
+
+EN: Edit
+UZ: Tahrirlash
+RU: Редактировать
+
+EN: Add
+UZ: Qoʻshish
+RU: Добавить
+
+EN: Send
+UZ: Yuborish
+RU: Отправить
+
+EN: Copy
+UZ: Nusxa olish
+RU: Копировать
+
+EN: Open link
+UZ: Havolani ochish
+RU: Открыть ссылку
+
+EN: Show more
+UZ: Koʻproq koʻrsatish
+RU: Показать ещё
+
+EN: Details
+UZ: Tafsilotlar
+RU: Подробности
+
+EN: Profile
+UZ: Profil
+RU: Профиль
+
+EN: Notifications
+UZ: Bildirishnomalar
+RU: Уведомления
+
+EN: Privacy
+UZ: Maxfiylik
+RU: Конфиденциальность
+
+EN: Security
+UZ: Xavfsizlik
+RU: Безопасность
+
+EN: Order accepted
+UZ: Buyurtma qabul qilindi
+RU: Заказ принят
+
+EN: Order canceled
+UZ: Buyurtma bekor qilindi
+RU: Заказ отменён
+
+EN: Payment successful
+UZ: Toʻlov muvaffaqiyatli oʻtdi
+RU: Оплата прошла успешно
+
+EN: Payment failed
+UZ: Toʻlov amalga oshmadi
+RU: Оплата не прошла
+
+EN: Top up balance
+UZ: Balansni toʻldirish
+RU: Пополнить баланс
+
+EN: Invite friends
+UZ: Doʻstlarni taklif qiling
+RU: Пригласите друзей
+
+EN: Get a bonus
+UZ: Bonus oling
+RU: Получите бонус
+
+EN: Gift
+UZ: Sovgʻa
+RU: Подарок
+
+EN: Prize
+UZ: Sovrin
+RU: Приз
+
+EN: Under maintenance
+UZ: Texnik ishlar olib borilmoqda
+RU: Ведутся технические работы
+
+EN: Thank you for your attention
+UZ: Eʼtiboringiz uchun rahmat
+RU: Спасибо за внимание
+
+EN: Thank you for subscribing
+UZ: Obuna boʻlganingiz uchun rahmat
+RU: Спасибо за подписку
+
+EN: See you tomorrow
+UZ: Ertagacha
+RU: До завтра
+
+EN: Have a nice evening
+UZ: Kechingiz xayrli oʻtsin
+RU: Хорошего вечера
+
+EN: Sweet dreams
+UZ: Shirin tushlar
+RU: Сладких снов
+
+EN: New episode
+UZ: Yangi qism
+RU: Новая серия
+
+EN: Watch the video
+UZ: Videoni tomosha qiling
+RU: Посмотрите видео
+
+EN: Full version
+UZ: Toʻliq versiya
+RU: Полная версия
+
+EN: Listen
+UZ: Tinglang
+RU: Послушайте
+
+EN: Read
+UZ: Oʻqing
+RU: Читайте
+
+EN: Look
+UZ: Qarang
+RU: Смотрите
+
+EN: Save this post
+UZ: Postni saqlab qoʻying
+RU: Сохраните этот пост
+
+EN: Send to a friend
+UZ: Doʻstingizga yuboring
+RU: Отправьте другу
+
+EN: Leave a reaction
+UZ: Reaksiya qoldiring
+RU: Поставьте реакцию
+
+EN: Like
+UZ: Yoqdi
+RU: Нравится
+
+EN: Dislike
+UZ: Yoqmadi
+RU: Не нравится
+
+EN: Subscribers
+UZ: Obunachilar
+RU: Подписчики
+
+EN: Members
+UZ: Aʼzolar
+RU: Участники
+
+EN: Admin
+UZ: Admin
+RU: Админ
+
+EN: You are blocked
+UZ: Siz bloklandingiz
+RU: Вы заблокированы
+
+EN: Welcome to the group
+UZ: Guruhga xush kelibsiz
+RU: Добро пожаловать в группу
+
+EN: Welcome to our channel
+UZ: Kanalimizga xush kelibsiz
+RU: Добро пожаловать на наш канал
+
+EN: Read the rules
+UZ: Qoidalarni oʻqing
+RU: Прочитайте правила
+
+EN: Do not swear
+UZ: Soʻkinmang
+RU: Не ругайтесь
+
+EN: Be polite
+UZ: Xushmuomala boʻling
+RU: Будьте вежливы
+
+EN: Limited time
+UZ: Vaqt cheklangan
+RU: Ограниченное время
+
+EN: Hurry up
+UZ: Shoshiling
+RU: Торопитесь
+
+EN: Last chance
+UZ: Oxirgi imkoniyat
+RU: Последний шанс
+
+EN: Only today
+UZ: Faqat bugun
+RU: Только сегодня
+
+EN: New price
+UZ: Yangi narx
+RU: Новая цена
+
+EN: Cheap
+UZ: Arzon
+RU: Дёшево
+
+EN: Expensive
+UZ: Qimmat
+RU: Дорого
+
+EN: Quality
+UZ: Sifat
+RU: Качество
+
+EN: Guarantee
+UZ: Kafolat
+RU: Гарантия
+
+EN: Shop
+UZ: Doʻkon
+RU: Магазин
+
+EN: Product
+UZ: Mahsulot
+RU: Товар
+
+EN: Catalog
+UZ: Katalog
+RU: Каталог
+
+EN: Cart
+UZ: Savat
+RU: Корзина
+
+EN: My orders
+UZ: Buyurtmalarim
+RU: Мои заказы
+
+EN: Reviews
+UZ: Sharhlar
+RU: Отзывы
+
+EN: Frequently asked questions
+UZ: Koʻp beriladigan savollar
+RU: Часто задаваемые вопросы
+
+EN: Instructions
+UZ: Yoʻriqnoma
+RU: Инструкция
+
+EN: Verification code
+UZ: Tasdiqlash kodi
+RU: Код подтверждения
+
+EN: Enter the code
+UZ: Kodni kiriting
+RU: Введите код
+
+EN: Invalid code
+UZ: Kod notoʻgʻri
+RU: Неверный код
+
+EN: Wrong password
+UZ: Parol notoʻgʻri
+RU: Неверный пароль
+
+EN: File not found
+UZ: Fayl topilmadi
+RU: Файл не найден
+
+EN: No internet connection
+UZ: Internet aloqasi yoʻq
+RU: Нет подключения к интернету
+
+EN: Downloading
+UZ: Yuklab olinmoqda
+RU: Скачивается
+
+EN: Sending
+UZ: Yuborilmoqda
+RU: Отправляется
+
+EN: Processing
+UZ: Bajarilmoqda
+RU: Обрабатывается
+
+EN: Your request has been accepted
+UZ: Soʻrovingiz qabul qilindi
+RU: Ваш запрос принят
+
+EN: We will contact you soon
+UZ: Tez orada siz bilan bogʻlanamiz
+RU: Мы скоро свяжемся с вами
+
+EN: Bot is under development
+UZ: Bot ishlab chiqilmoqda
+RU: Бот находится в разработке
+
+EN: Unknown command
+UZ: Nomaʼlum buyruq
+RU: Неизвестная команда
+
+EN: Happy weekend
+UZ: Dam olish kunlaringiz maroqli oʻtsin
+RU: Приятных выходных
+
+EN: Good day
+UZ: Xayrli kun
+RU: Добрый день
+
+EN: Dear friends
+UZ: Hurmatli doʻstlar
+RU: Дорогие друзья
+
+EN: Dear subscribers
+UZ: Hurmatli obunachilar
+RU: Дорогие подписчики
+
+EN: Thank you all
+UZ: Barchangizga rahmat
+RU: Спасибо всем
+
+EN: Good news
+UZ: Xushxabar
+RU: Хорошие новости
+
+EN: Bad news
+UZ: Yomon xabar
+RU: Плохие новости
+
+EN: Very important
+UZ: Juda muhim
+RU: Очень важно
+
+EN: Must read
+UZ: Albatta oʻqing
+RU: Обязательно к прочтению
+
+EN: Must watch
+UZ: Albatta koʻring
+RU: Обязательно к просмотру
+
+EN: New article
+UZ: Yangi maqola
+RU: Новая статья
+
+EN: New song
+UZ: Yangi qoʻshiq
+RU: Новая песня
+
+EN: New movie
+UZ: Yangi kino
+RU: Новый фильм
+
+EN: New game
+UZ: Yangi oʻyin
+RU: Новая игра
+
+EN: New product
+UZ: Yangi mahsulot
+RU: Новый товар
+
+EN: Special offer
+UZ: Maxsus taklif
+RU: Специальное предложение
+
+EN: Best price
+UZ: Eng yaxshi narx
+RU: Лучшая цена
+
+EN: Limited quantity
+UZ: Soni cheklangan
+RU: Количество ограничено
+
+EN: Pre-order
+UZ: Oldindan buyurtma
+RU: Предзаказ
+
+EN: Call us
+UZ: Bizga qoʻngʻiroq qiling
+RU: Позвоните нам
+
+EN: Write to the admin
+UZ: Adminga yozing
+RU: Напишите админу
+
+EN: Link in bio
+UZ: Havola profilda
+RU: Ссылка в профиле
+
+EN: Link below
+UZ: Havola pastda
+RU: Ссылка ниже
+
+EN: Details below
+UZ: Batafsil pastda
+RU: Подробности ниже
+
+EN: Choose one
+UZ: Bittasini tanlang
+RU: Выберите один вариант
+
+EN: Who is online?
+UZ: Kim onlayn?
+RU: Кто онлайн?
+
+EN: Good question
+UZ: Yaxshi savol
+RU: Хороший вопрос
+
+EN: Stay tuned
+UZ: Bizni kuzatib boring
+RU: Следите за обновлениями
+
+EN: Work in progress
+UZ: Ish davom etmoqda
+RU: Работа идёт
+
+EN: Thanks for watching
+UZ: Tomosha qilganingiz uchun rahmat
+RU: Спасибо за просмотр
+
+EN: Good idea
+UZ: Yaxshi fikr
+RU: Хорошая идея
+
+EN: I think so
+UZ: Menimcha shunday
+RU: Я так думаю
+
+EN: Not sure
+UZ: Ishonchim komil emas
+RU: Не уверен
+
+EN: That's true
+UZ: Bu rost
+RU: Это правда
+
+EN: That's right
+UZ: Toʻgʻri
+RU: Верно
+
+EN: Wrong
+UZ: Notoʻgʻri
+RU: Неправильно
+
+EN: Me too
+UZ: Men ham
+RU: Я тоже
+
+EN: Excuse me
+UZ: Uzr
+RU: Простите
+
+EN: Help me
+UZ: Menga yordam bering
+RU: Помогите мне
+
+EN: Come in
+UZ: Kiring
+RU: Входите
+
+EN: Let's start
+UZ: Boshladik
+RU: Начнём
+
+EN: Are you ready?
+UZ: Tayyormisiz?
+RU: Вы готовы?
+
+EN: I'm ready
+UZ: Men tayyorman
+RU: Я готов
+
+EN: Very soon
+UZ: Juda tez orada
+RU: Очень скоро
+
+EN: Right now
+UZ: Ayni hozir
+RU: Прямо сейчас
+
+EN: Every day
+UZ: Har kuni
+RU: Каждый день
+
+EN: This week
+UZ: Shu hafta
+RU: На этой неделе
+
+EN: Next week
+UZ: Keyingi hafta
+RU: На следующей неделе
+
+EN: This month
+UZ: Shu oy
+RU: В этом месяце
+
+EN: This year
+UZ: Shu yil
+RU: В этом году
+
+EN: Morning
+UZ: Tong
+RU: Утро
+
+EN: Evening
+UZ: Kechqurun
+RU: Вечер
+
+EN: Night
+UZ: Tun
+RU: Ночь
+
+EN: Holiday
+UZ: Bayram
+RU: Праздник
+
+EN: Wedding
+UZ: Toʻy
+RU: Свадьба
+
+EN: Meeting
+UZ: Uchrashuv
+RU: Встреча
+
+EN: Exam
+UZ: Imtihon
+RU: Экзамен
+
+EN: Homework
+UZ: Uy vazifasi
+RU: Домашнее задание
+
+EN: Football
+UZ: Futbol
+RU: Футбол
+
+EN: Match result
+UZ: Oʻyin natijasi
+RU: Результат матча
+
+EN: Apple
+UZ: Olma
+RU: Яблоко
+
+EN: Fruits
+UZ: Mevalar
+RU: Фрукты
+
+EN: Vegetables
+UZ: Sabzavotlar
+RU: Овощи
+
+EN: Meat
+UZ: Goʻsht
+RU: Мясо
+
+EN: Milk
+UZ: Sut
+RU: Молоко
+
+EN: Restaurant
+UZ: Restoran
+RU: Ресторан
+
+EN: Hospital
+UZ: Shifoxona
+RU: Больница
+
+EN: Pharmacy
+UZ: Dorixona
+RU: Аптека
+
+EN: Market
+UZ: Bozor
+RU: Рынок
+
+EN: Bank
+UZ: Bank
+RU: Банк
+
+EN: Airport
+UZ: Aeroport
+RU: Аэропорт
+
+EN: Bus
+UZ: Avtobus
+RU: Автобус
+
+EN: Train
+UZ: Poyezd
+RU: Поезд
+
+EN: Ticket
+UZ: Chipta
+RU: Билет
+
+EN: Hotel
+UZ: Mehmonxona
+RU: Гостиница
+
+EN: Map
+UZ: Xarita
+RU: Карта
+
+EN: Location
+UZ: Joylashuv
+RU: Местоположение
+
+EN: Left
+UZ: Chapga
+RU: Налево
+
+EN: Right
+UZ: Oʻngga
+RU: Направо
+
+EN: Big
+UZ: Katta
+RU: Большой
+
+EN: Small
+UZ: Kichik
+RU: Маленький
+
+EN: New
+UZ: Yangi
+RU: Новый
+
+EN: Old
+UZ: Eski
+RU: Старый
+
+EN: Fast
+UZ: Tez
+RU: Быстро
+
+EN: Slow
+UZ: Sekin
+RU: Медленно
+
+EN: Hot
+UZ: Issiq
+RU: Горячо
+
+EN: Cold
+UZ: Sovuq
+RU: Холодно
+
+EN: Easy
+UZ: Oson
+RU: Легко
+
+EN: Difficult
+UZ: Qiyin
+RU: Трудно
+
+EN: Ready
+UZ: Tayyor
+RU: Готово
+
+EN: Sun
+UZ: Quyosh
+RU: Солнце
+
+EN: Moon
+UZ: Oy
+RU: Луна
+
+EN: Rain
+UZ: Yomgʻir
+RU: Дождь
+
+EN: Snow
+UZ: Qor
+RU: Снег
+
+EN: Wind
+UZ: Shamol
+RU: Ветер
+
+EN: Flower
+UZ: Gul
+RU: Цветок
+
+EN: Tree
+UZ: Daraxt
+RU: Дерево
+
+EN: Cat
+UZ: Mushuk
+RU: Кошка
+
+EN: Dog
+UZ: It
+RU: Собака
+
+EN: Bird
+UZ: Qush
+RU: Птица
+
+EN: Fish
+UZ: Baliq
+RU: Рыба
+
+EN: Horse
+UZ: Ot
+RU: Лошадь
+
+EN: Love
+UZ: Muhabbat
+RU: Любовь
+
+EN: Peace
+UZ: Tinchlik
+RU: Мир
+
+EN: Happiness
+UZ: Baxt
+RU: Счастье
+
+EN: Dream
+UZ: Orzu
+RU: Мечта
+
+EN: Hope
+UZ: Umid
+RU: Надежда
+
+EN: Time
+UZ: Vaqt
+RU: Время
+
+EN: Day
+UZ: Kun
+RU: День
+
+EN: Week
+UZ: Hafta
+RU: Неделя
+
+EN: Month
+UZ: Oy
+RU: Месяц
+
+EN: Year
+UZ: Yil
+RU: Год
+
+EN: Hour
+UZ: Soat
+RU: Час
+
+EN: Minute
+UZ: Daqiqa
+RU: Минута
+
+EN: Name
+UZ: Ism
+RU: Имя
+
+EN: Age
+UZ: Yosh
+RU: Возраст
+
+EN: Man
+UZ: Erkak
+RU: Мужчина
+
+EN: Woman
+UZ: Ayol
+RU: Женщина
+
+EN: Boy
+UZ: Oʻgʻil bola
+RU: Мальчик
+
+EN: Girl
+UZ: Qiz bola
+RU: Девочка
+
+EN: Good luck to everyone
+UZ: Hammaga omad
+RU: Всем удачи
+
+EN: Good morning everyone
+UZ: Hammaga xayrli tong
+RU: Всем доброе утро
+
+EN: Good night everyone
+UZ: Hammaga xayrli tun
+RU: Всем спокойной ночи
+
+EN: Hello everyone
+UZ: Hammaga salom
+RU: Всем привет
+
+EN: Thanks for your support
+UZ: Qoʻllab-quvvatlaganingiz uchun rahmat
+RU: Спасибо за поддержку
+
+EN: We are back
+UZ: Biz qaytdik
+RU: Мы вернулись
+
+EN: Sorry for the delay
+UZ: Kechikkanimiz uchun uzr
+RU: Извините за задержку
+
+EN: Registration is open
+UZ: Roʻyxatdan oʻtish ochildi
+RU: Регистрация открыта
+
+EN: Registration is closed
+UZ: Roʻyxatdan oʻtish yopildi
+RU: Регистрация закрыта
+
+EN: Orders are open
+UZ: Buyurtmalar qabul qilinmoqda
+RU: Приём заказов открыт
+
+EN: Sold out
+UZ: Hammasi sotildi
+RU: Всё распродано
+
+EN: Back in stock
+UZ: Yana sotuvda
+RU: Снова в наличии
+
+EN: Price on request
+UZ: Narxi soʻrov boʻyicha
+RU: Цена по запросу
+
+EN: Cash
+UZ: Naqd pul
+RU: Наличные
+
+EN: Card
+UZ: Karta
+RU: Карта
+
+EN: Installment plan
+UZ: Muddatli toʻlov
+RU: Рассрочка
+
+EN: Online course
+UZ: Onlayn kurs
+RU: Онлайн-курс
+
+EN: Free lesson
+UZ: Bepul dars
+RU: Бесплатный урок
+
+EN: Certificate
+UZ: Sertifikat
+RU: Сертификат
+
+EN: Schedule
+UZ: Jadval
+RU: Расписание
+
+EN: Exchange rate
+UZ: Valyuta kursi
+RU: Курс валют
+
+EN: Weather forecast
+UZ: Ob-havo maʼlumoti
+RU: Прогноз погоды
+
+EN: Prayer times
+UZ: Namoz vaqtlari
+RU: Время намаза
+
+EN: Quote of the day
+UZ: Kun hikmati
+RU: Цитата дня
+
+EN: Question of the day
+UZ: Kun savoli
+RU: Вопрос дня
+
+EN: Photo of the day
+UZ: Kun surati
+RU: Фото дня
+
+EN: Top 10
+UZ: Eng yaxshi 10 talik
+RU: Топ-10
+
+EN: Guess the answer
+UZ: Javobni toping
+RU: Угадайте ответ
+
+EN: Correct answer
+UZ: Toʻgʻri javob
+RU: Правильный ответ
+
+EN: Wrong answer
+UZ: Notoʻgʻri javob
+RU: Неправильный ответ
+
+EN: Channel
+UZ: Kanal
+RU: Канал
+
+EN: Group
+UZ: Guruh
+RU: Группа
+
+EN: Bot
+UZ: Bot
+RU: Бот
+
+EN: Chat
+UZ: Suhbat
+RU: Чат
+
+EN: Message
+UZ: Xabar
+RU: Сообщение
+
+EN: Post
+UZ: Post
+RU: Пост
+
+EN: Story
+UZ: Hikoya
+RU: История
+
+EN: Sticker
+UZ: Stiker
+RU: Стикер
+
+EN: File
+UZ: Fayl
+RU: Файл
+
+EN: Voice message
+UZ: Ovozli xabar
+RU: Голосовое сообщение
+
+EN: Contact
+UZ: Kontakt
+RU: Контакт
+
+EN: Pinned message
+UZ: Qadalgan xabar
+RU: Закреплённое сообщение
+
+EN: Check the pinned message
+UZ: Qadalgan xabarni koʻring
+RU: Посмотрите закреплённое сообщение
+
+EN: Comments are open
+UZ: Izohlar ochiq
+RU: Комментарии открыты
+
+EN: Comments are closed
+UZ: Izohlar yopiq
+RU: Комментарии закрыты
+
+EN: The chat is closed
+UZ: Chat yopildi
+RU: Чат закрыт
+
+EN: The chat is open
+UZ: Chat ochildi
+RU: Чат открыт
+
+EN: Add your friends
+UZ: Doʻstlaringizni qoʻshing
+RU: Добавьте своих друзей
+
+EN: Send your questions
+UZ: Savollaringizni yuboring
+RU: Присылайте свои вопросы
+
+EN: Send your suggestions
+UZ: Takliflaringizni yuboring
+RU: Присылайте свои предложения
+
+EN: Your opinion matters
+UZ: Fikringiz biz uchun muhim
+RU: Ваше мнение важно
+
+EN: Bug fixes
+UZ: Xatolar tuzatildi
+RU: Исправлены ошибки
+
+EN: New features
+UZ: Yangi imkoniyatlar
+RU: Новые функции
+
+EN: Dark mode
+UZ: Tungi rejim
+RU: Ночной режим
+
+EN: Premium
+UZ: Premium
+RU: Премиум
+
+EN: Version
+UZ: Versiya
+RU: Версия
+
+EN: Size
+UZ: Hajmi
+RU: Размер
+
+EN: Official channel
+UZ: Rasmiy kanal
+RU: Официальный канал
+
+EN: Beware of scammers
+UZ: Firibgarlardan ehtiyot boʻling
+RU: Остерегайтесь мошенников
+
+EN: Do not share your code
+UZ: Kodingizni hech kimga bermang
+RU: Никому не сообщайте свой код
+
+EN: Engineer
+UZ: Muhandis
+RU: Инженер
+
+EN: Programmer
+UZ: Dasturchi
+RU: Программист
+
+EN: Driver
+UZ: Haydovchi
+RU: Водитель
+
+EN: Seller
+UZ: Sotuvchi
+RU: Продавец
+
+EN: Buyer
+UZ: Xaridor
+RU: Покупатель
+
+EN: Cook
+UZ: Oshpaz
+RU: Повар
+
+EN: Builder
+UZ: Quruvchi
+RU: Строитель
+
+EN: Lawyer
+UZ: Huquqshunos
+RU: Юрист
+
+EN: Journalist
+UZ: Jurnalist
+RU: Журналист
+
+EN: Designer
+UZ: Dizayner
+RU: Дизайнер
+
+EN: Clothes
+UZ: Kiyimlar
+RU: Одежда
+
+EN: Shoes
+UZ: Poyabzal
+RU: Обувь
+
+EN: Watch
+UZ: Soat
+RU: Часы
+
+EN: Bag
+UZ: Sumka
+RU: Сумка
+
+EN: Furniture
+UZ: Mebel
+RU: Мебель
+
+EN: Apartment
+UZ: Kvartira
+RU: Квартира
+
+EN: For rent
+UZ: Ijaraga beriladi
+RU: Сдаётся в аренду
+
+EN: Wanted
+UZ: Qidirilmoqda
+RU: Разыскивается
+
+EN: Lost
+UZ: Yoʻqolgan
+RU: Потеряно
+
+EN: Found
+UZ: Topildi
+RU: Найдено
+
+EN: Urgent
+UZ: Shoshilinch
+RU: Срочно
+
+EN: Warning
+UZ: Ogohlantirish
+RU: Предупреждение
+
+EN: Tips
+UZ: Maslahatlar
+RU: Советы
+
+EN: Useful information
+UZ: Foydali maʼlumot
+RU: Полезная информация
+
+EN: Did you know?
+UZ: Bilasizmi?
+RU: Знаете ли вы?
+
+EN: Interesting facts
+UZ: Qiziqarli faktlar
+RU: Интересные факты
+
+EN: Success story
+UZ: Muvaffaqiyat hikoyasi
+RU: История успеха
+
+EN: Motivation
+UZ: Motivatsiya
+RU: Мотивация
+
+EN: Never give up
+UZ: Hech qachon taslim boʻlmang
+RU: Никогда не сдавайтесь
+
+EN: Believe in yourself
+UZ: Oʻzingizga ishoning
+RU: Верьте в себя
+
+EN: Mathematics
+UZ: Matematika
+RU: Математика
+
+EN: Physics
+UZ: Fizika
+RU: Физика
+
+EN: Chemistry
+UZ: Kimyo
+RU: Химия
+
+EN: Biology
+UZ: Biologiya
+RU: Биология
+
+EN: Geography
+UZ: Geografiya
+RU: География
+
+EN: Literature
+UZ: Adabiyot
+RU: Литература
+
+EN: English language
+UZ: Ingliz tili
+RU: Английский язык
+
+EN: Russian language
+UZ: Rus tili
+RU: Русский язык
+
+EN: Uzbek language
+UZ: Oʻzbek tili
+RU: Узбекский язык
+
+EN: Vocabulary
+UZ: Lugʻat
+RU: Словарь
+
+EN: Grammar
+UZ: Grammatika
+RU: Грамматика
+
+EN: Word of the day
+UZ: Kun soʻzi
+RU: Слово дня
+
+EN: Test
+UZ: Test
+RU: Тест
+
+EN: Task
+UZ: Topshiriq
+RU: Задание
+
+EN: Solution
+UZ: Yechim
+RU: Решение
+
+EN: Example
+UZ: Misol
+RU: Пример
+
+EN: Practice
+UZ: Amaliyot
+RU: Практика
+
+EN: Theory
+UZ: Nazariya
+RU: Теория
+
+EN: Course
+UZ: Kurs
+RU: Курс
+
+EN: Teachers
+UZ: Oʻqituvchilar
+RU: Учителя
+
+EN: Students
+UZ: Talabalar
+RU: Студенты
+
+EN: Admission
+UZ: Qabul
+RU: Приём
+
+EN: Scholarship
+UZ: Stipendiya
+RU: Стипендия
+
+EN: Grant
+UZ: Grant
+RU: Грант
+
+EN: Deadline
+UZ: Oxirgi muddat
+RU: Крайний срок
+
+EN: Start date
+UZ: Boshlanish sanasi
+RU: Дата начала
+
+EN: End date
+UZ: Tugash sanasi
+RU: Дата окончания
+
+EN: Participate
+UZ: Ishtirok etish
+RU: Участвовать
+
+EN: Participants
+UZ: Ishtirokchilar
+RU: Участники
+
+EN: Good luck on your exam
+UZ: Imtihonda omad
+RU: Удачи на экзамене
