@@ -2393,3 +2393,2903 @@ RU: Участники
 EN: Good luck on your exam
 UZ: Imtihonda omad
 RU: Удачи на экзамене
+
+EN: Username
+UZ: Foydalanuvchi nomi
+RU: Имя пользователя
+
+EN: First name
+UZ: Ism
+RU: Имя
+
+EN: Last name
+UZ: Familiya
+RU: Фамилия
+
+EN: Date of birth
+UZ: Tugʻilgan sana
+RU: Дата рождения
+
+EN: Gender
+UZ: Jins
+RU: Пол
+
+EN: Male
+UZ: Erkak
+RU: Мужской
+
+EN: Female
+UZ: Ayol
+RU: Женский
+
+EN: City/region
+UZ: Shahar/viloyat
+RU: Город/область
+
+EN: Postal code
+UZ: Pochta indeksi
+RU: Почтовый индекс
+
+EN: Email address
+UZ: Email manzil
+RU: Адрес электронной почты
+
+EN: Password recovery
+UZ: Parolni tiklash
+RU: Восстановление пароля
+
+EN: Forgot password?
+UZ: Parolni unutdingizmi?
+RU: Забыли пароль?
+
+EN: Reset password
+UZ: Parolni tiklash
+RU: Сбросить пароль
+
+EN: Change password
+UZ: Parolni oʻzgartirish
+RU: Изменить пароль
+
+EN: Current password
+UZ: Joriy parol
+RU: Текущий пароль
+
+EN: New password
+UZ: Yangi parol
+RU: Новый пароль
+
+EN: Confirm password
+UZ: Parolni tasdiqlang
+RU: Подтвердите пароль
+
+EN: Passwords do not match
+UZ: Parollar mos kelmadi
+RU: Пароли не совпадают
+
+EN: Account
+UZ: Hisob
+RU: Аккаунт
+
+EN: My account
+UZ: Mening hisobim
+RU: Мой аккаунт
+
+EN: Account settings
+UZ: Hisob sozlamalari
+RU: Настройки аккаунта
+
+EN: Sign in
+UZ: Kirish
+RU: Войти
+
+EN: Sign out
+UZ: Chiqish
+RU: Выйти
+
+EN: Create account
+UZ: Hisob yaratish
+RU: Создать аккаунт
+
+EN: Already have an account?
+UZ: Hisobingiz bormi?
+RU: Уже есть аккаунт?
+
+EN: Don't have an account?
+UZ: Hisobingiz yoʻqmi?
+RU: Нет аккаунта?
+
+EN: Terms of use
+UZ: Foydalanish shartlari
+RU: Условия использования
+
+EN: Privacy policy
+UZ: Maxfiylik siyosati
+RU: Политика конфиденциальности
+
+EN: I agree to the terms
+UZ: Shartlarga roziman
+RU: Я согласен с условиями
+
+EN: Accept
+UZ: Qabul qilish
+RU: Принять
+
+EN: Decline
+UZ: Rad etish
+RU: Отклонить
+
+EN: Allow
+UZ: Ruxsat berish
+RU: Разрешить
+
+EN: Deny
+UZ: Rad etish
+RU: Запретить
+
+EN: Enable notifications
+UZ: Bildirishnomalarni yoqish
+RU: Включить уведомления
+
+EN: Disable notifications
+UZ: Bildirishnomalarni oʻchirish
+RU: Отключить уведомления
+
+EN: Notification settings
+UZ: Bildirishnoma sozlamalari
+RU: Настройки уведомлений
+
+EN: Sound
+UZ: Ovoz
+RU: Звук
+
+EN: Vibration
+UZ: Tebranish
+RU: Вибрация
+
+EN: Theme
+UZ: Mavzu
+RU: Тема
+
+EN: Light mode
+UZ: Yorugʻ rejim
+RU: Светлый режим
+
+EN: Auto
+UZ: Avtomatik
+RU: Авто
+
+EN: Manual
+UZ: Qoʻlda
+RU: Вручную
+
+EN: Select all
+UZ: Hammasini tanlash
+RU: Выбрать все
+
+EN: Deselect all
+UZ: Tanlovni bekor qilish
+RU: Снять выделение
+
+EN: Selected
+UZ: Tanlangan
+RU: Выбрано
+
+EN: Required field
+UZ: Majburiy maydon
+RU: Обязательное поле
+
+EN: Optional
+UZ: Ixtiyoriy
+RU: Необязательно
+
+EN: Fill in the field
+UZ: Maydonni toʻldiring
+RU: Заполните поле
+
+EN: Invalid email
+UZ: Email notoʻgʻri
+RU: Неверный email
+
+EN: Invalid phone number
+UZ: Telefon raqami notoʻgʻri
+RU: Неверный номер телефона
+
+EN: Too short
+UZ: Juda qisqa
+RU: Слишком коротко
+
+EN: Too long
+UZ: Juda uzun
+RU: Слишком длинно
+
+EN: Upload
+UZ: Yuklash
+RU: Загрузить
+
+EN: Upload file
+UZ: Fayl yuklash
+RU: Загрузить файл
+
+EN: Choose file
+UZ: Faylni tanlang
+RU: Выберите файл
+
+EN: No file chosen
+UZ: Fayl tanlanmagan
+RU: Файл не выбран
+
+EN: File size
+UZ: Fayl hajmi
+RU: Размер файла
+
+EN: Supported formats
+UZ: Qoʻllab-quvvatlanadigan formatlar
+RU: Поддерживаемые форматы
+
+EN: Download complete
+UZ: Yuklab olish tugadi
+RU: Загрузка завершена
+
+EN: Upload complete
+UZ: Yuklash tugadi
+RU: Загрузка завершена
+
+EN: Cancel upload
+UZ: Yuklashni bekor qilish
+RU: Отменить загрузку
+
+EN: Retry
+UZ: Qayta urinish
+RU: Повторить
+
+EN: Refresh
+UZ: Yangilash
+RU: Обновить
+
+EN: Page
+UZ: Sahifa
+RU: Страница
+
+EN: Previous page
+UZ: Oldingi sahifa
+RU: Предыдущая страница
+
+EN: Next page
+UZ: Keyingi sahifa
+RU: Следующая страница
+
+EN: Page not found
+UZ: Sahifa topilmadi
+RU: Страница не найдена
+
+EN: Server error
+UZ: Server xatosi
+RU: Ошибка сервера
+
+EN: Connection error
+UZ: Ulanish xatosi
+RU: Ошибка подключения
+
+EN: Timeout
+UZ: Vaqt tugadi
+RU: Тайм-аут
+
+EN: Session expired
+UZ: Seans muddati tugadi
+RU: Сессия истекла
+
+EN: Please log in again
+UZ: Iltimos, qayta kiring
+RU: Пожалуйста, войдите снова
+
+EN: Unauthorized
+UZ: Ruxsatsiz
+RU: Неавторизовано
+
+EN: Forbidden
+UZ: Taqiqlangan
+RU: Запрещено
+
+EN: Contact support
+UZ: Qoʻllab-quvvatlash xizmatiga murojaat qiling
+RU: Свяжитесь с поддержкой
+
+EN: Report a problem
+UZ: Muammo haqida xabar bering
+RU: Сообщить о проблеме
+
+EN: Feedback
+UZ: Fikr-mulohaza
+RU: Обратная связь
+
+EN: Rate us
+UZ: Bizni baholang
+RU: Оцените нас
+
+EN: Leave feedback
+UZ: Fikr qoldiring
+RU: Оставьте отзыв
+
+EN: Thank you for your feedback
+UZ: Fikringiz uchun rahmat
+RU: Спасибо за отзыв
+
+EN: FAQ
+UZ: Koʻp soʻraladigan savollar
+RU: Часто задаваемые вопросы
+
+EN: Help center
+UZ: Yordam markazi
+RU: Центр помощи
+
+EN: User guide
+UZ: Foydalanuvchi qoʻllanmasi
+RU: Руководство пользователя
+
+EN: Cookie policy
+UZ: Cookie siyosati
+RU: Политика cookie
+
+EN: Accept cookies
+UZ: Cookie fayllarini qabul qilish
+RU: Принять cookie
+
+EN: Manage cookies
+UZ: Cookie fayllarini boshqarish
+RU: Управлять cookie
+
+EN: Learn more
+UZ: Batafsil
+RU: Узнать больше
+
+EN: Show less
+UZ: Kamroq koʻrsatish
+RU: Показать меньше
+
+EN: Expand
+UZ: Ochish
+RU: Развернуть
+
+EN: Collapse
+UZ: Yopish
+RU: Свернуть
+
+EN: Close
+UZ: Yopish
+RU: Закрыть
+
+EN: Open in new tab
+UZ: Yangi oynada ochish
+RU: Открыть в новой вкладке
+
+EN: Copy link
+UZ: Havolani nusxalash
+RU: Копировать ссылку
+
+EN: Link copied
+UZ: Havola nusxalandi
+RU: Ссылка скопирована
+
+EN: Share link
+UZ: Havolani ulashish
+RU: Поделиться ссылкой
+
+EN: QR code
+UZ: QR kod
+RU: QR-код
+
+EN: Scan QR code
+UZ: QR kodni skanerlash
+RU: Сканировать QR-код
+
+EN: Camera
+UZ: Kamera
+RU: Камера
+
+EN: Microphone
+UZ: Mikrofon
+RU: Микрофон
+
+EN: Gallery
+UZ: Galereya
+RU: Галерея
+
+EN: Take photo
+UZ: Rasmga olish
+RU: Сделать фото
+
+EN: Record video
+UZ: Video yozish
+RU: Записать видео
+
+EN: Record voice
+UZ: Ovoz yozish
+RU: Записать голос
+
+EN: Attach
+UZ: Biriktirish
+RU: Прикрепить
+
+EN: Remove
+UZ: Olib tashlash
+RU: Удалить
+
+EN: Clear
+UZ: Tozalash
+RU: Очистить
+
+EN: Undo
+UZ: Bekor qilish
+RU: Отменить
+
+EN: Redo
+UZ: Qayta bajarish
+RU: Повторить
+
+EN: Cut
+UZ: Kesish
+RU: Вырезать
+
+EN: Paste
+UZ: Qoʻyish
+RU: Вставить
+
+EN: Filter
+UZ: Filtrlash
+RU: Фильтр
+
+EN: Sort
+UZ: Saralash
+RU: Сортировать
+
+EN: Newest
+UZ: Eng yangi
+RU: Новые
+
+EN: Oldest
+UZ: Eng eski
+RU: Старые
+
+EN: Popular
+UZ: Mashhur
+RU: Популярные
+
+EN: Recommended
+UZ: Tavsiya etilgan
+RU: Рекомендуемые
+
+EN: Trending
+UZ: Trendda
+RU: В тренде
+
+EN: Categories
+UZ: Kategoriyalar
+RU: Категории
+
+EN: All
+UZ: Barchasi
+RU: Все
+
+EN: None
+UZ: Hech biri
+RU: Ничего
+
+EN: Other
+UZ: Boshqa
+RU: Другое
+
+EN: More options
+UZ: Boshqa variantlar
+RU: Другие варианты
+
+EN: Options
+UZ: Variantlar
+RU: Варианты
+
+EN: No, thanks
+UZ: Yoʻq, rahmat
+RU: Нет, спасибо
+
+EN: Maybe later
+UZ: Balki keyinroq
+RU: Может быть, позже
+
+EN: Remind me later
+UZ: Keyinroq eslatib qoʻying
+RU: Напомнить позже
+
+EN: Don't show again
+UZ: Boshqa koʻrsatmang
+RU: Больше не показывать
+
+EN: Got it
+UZ: Tushundim
+RU: Понятно
+
+EN: Skip
+UZ: Oʻtkazib yuborish
+RU: Пропустить
+
+EN: Finish
+UZ: Tugatish
+RU: Завершить
+
+EN: Completed
+UZ: Bajarildi
+RU: Выполнено
+
+EN: In progress
+UZ: Davom etmoqda
+RU: В процессе
+
+EN: Pending
+UZ: Kutilmoqda
+RU: В ожидании
+
+EN: Approved
+UZ: Tasdiqlandi
+RU: Одобрено
+
+EN: Rejected
+UZ: Rad etildi
+RU: Отклонено
+
+EN: Blocked
+UZ: Bloklangan
+RU: Заблокировано
+
+EN: Unblock
+UZ: Blokdan chiqarish
+RU: Разблокировать
+
+EN: Report
+UZ: Shikoyat qilish
+RU: Пожаловаться
+
+EN: Report user
+UZ: Foydalanuvchi haqida shikoyat qilish
+RU: Пожаловаться на пользователя
+
+EN: Block user
+UZ: Foydalanuvchini bloklash
+RU: Заблокировать пользователя
+
+EN: Mute
+UZ: Ovozsiz qilish
+RU: Отключить звук
+
+EN: Unmute
+UZ: Ovozni yoqish
+RU: Включить звук
+
+EN: Follow
+UZ: Kuzatish
+RU: Подписаться
+
+EN: Unfollow
+UZ: Kuzatishni bekor qilish
+RU: Отписаться
+
+EN: Followers
+UZ: Kuzatuvchilar
+RU: Подписчики
+
+EN: Online status
+UZ: Onlayn holat
+RU: Статус онлайн
+
+EN: Last seen
+UZ: Oxirgi marta koʻrilgan
+RU: Был(а) в последний раз
+
+EN: Typing...
+UZ: Yozmoqda...
+RU: Печатает...
+
+EN: Delivered
+UZ: Yetkazildi
+RU: Доставлено
+
+EN: Seen
+UZ: Koʻrildi
+RU: Просмотрено
+
+EN: Edited
+UZ: Tahrirlangan
+RU: Изменено
+
+EN: Deleted
+UZ: Oʻchirilgan
+RU: Удалено
+
+EN: Reply
+UZ: Javob berish
+RU: Ответить
+
+EN: Forward
+UZ: Yoʻnaltirish
+RU: Переслать
+
+EN: Pin
+UZ: Qadash
+RU: Закрепить
+
+EN: Unpin
+UZ: Qadashni bekor qilish
+RU: Открепить
+
+EN: Mark as read
+UZ: Oʻqilgan deb belgilash
+RU: Отметить как прочитанное
+
+EN: Mark as unread
+UZ: Oʻqilmagan deb belgilash
+RU: Отметить как непрочитанное
+
+EN: Archive
+UZ: Arxivlash
+RU: Архивировать
+
+EN: Spam
+UZ: Spam
+RU: Спам
+
+EN: Search results
+UZ: Qidiruv natijalari
+RU: Результаты поиска
+
+EN: No results
+UZ: Natija yoʻq
+RU: Нет результатов
+
+EN: Search by name
+UZ: Nom boʻyicha qidirish
+RU: Поиск по имени
+
+EN: Search history
+UZ: Qidiruv tarixi
+RU: История поиска
+
+EN: Clear history
+UZ: Tarixni tozalash
+RU: Очистить историю
+
+EN: Recent
+UZ: Soʻnggi
+RU: Недавние
+
+EN: Favorites
+UZ: Sevimlilar
+RU: Избранное
+
+EN: Add to favorites
+UZ: Sevimlilarga qoʻshish
+RU: Добавить в избранное
+
+EN: Bookmark
+UZ: Xatchoʻp
+RU: Закладка
+
+EN: Draft
+UZ: Qoralama
+RU: Черновик
+
+EN: Publish
+UZ: Nashr qilish
+RU: Опубликовать
+
+EN: Published
+UZ: Nashr qilindi
+RU: Опубликовано
+
+EN: Preview
+UZ: Koʻrib chiqish
+RU: Предпросмотр
+
+EN: Delete post
+UZ: Postni oʻchirish
+RU: Удалить пост
+
+EN: Are you sure you want to delete?
+UZ: Rostdan ham oʻchirmoqchimisiz?
+RU: Вы уверены, что хотите удалить?
+
+EN: This action cannot be undone
+UZ: Bu amalni bekor qilib boʻlmaydi
+RU: Это действие нельзя отменить
+
+EN: Yes, delete
+UZ: Ha, oʻchirish
+RU: Да, удалить
+
+EN: No, cancel
+UZ: Yoʻq, bekor qilish
+RU: Нет, отмена
+
+EN: Confirm action
+UZ: Amalni tasdiqlang
+RU: Подтвердите действие
+
+EN: Action completed
+UZ: Amal bajarildi
+RU: Действие выполнено
+
+EN: Action failed
+UZ: Amal bajarilmadi
+RU: Действие не выполнено
+
+EN: Something went wrong
+UZ: Nimadir xato ketdi
+RU: Что-то пошло не так
+
+EN: Unexpected error
+UZ: Kutilmagan xatolik
+RU: Неожиданная ошибка
+
+EN: Error code
+UZ: Xatolik kodi
+RU: Код ошибки
+
+EN: Support team
+UZ: Qoʻllab-quvvatlash jamoasi
+RU: Команда поддержки
+
+EN: How can we help?
+UZ: Qanday yordam bera olamiz?
+RU: Чем мы можем помочь?
+
+EN: Describe your problem
+UZ: Muammoingizni tavsiflang
+RU: Опишите вашу проблему
+
+EN: Attach screenshot
+UZ: Skrinshot biriktiring
+RU: Прикрепите скриншот
+
+EN: Send request
+UZ: Soʻrov yuborish
+RU: Отправить запрос
+
+EN: Request sent
+UZ: Soʻrov yuborildi
+RU: Запрос отправлен
+
+EN: Ticket number
+UZ: Chipta raqami
+RU: Номер обращения
+
+EN: Status
+UZ: Holat
+RU: Статус
+
+EN: In review
+UZ: Koʻrib chiqilmoqda
+RU: На рассмотрении
+
+EN: Resolved
+UZ: Hal qilindi
+RU: Решено
+
+EN: Estimated time
+UZ: Taxminiy vaqt
+RU: Примерное время
+
+EN: Queue
+UZ: Navbat
+RU: Очередь
+
+EN: Operator
+UZ: Operator
+RU: Оператор
+
+EN: Chat ended
+UZ: Suhbat tugadi
+RU: Чат завершён
+
+EN: Rate the service
+UZ: Xizmatni baholang
+RU: Оцените обслуживание
+
+EN: Average
+UZ: Oʻrtacha
+RU: Средне
+
+EN: Poor
+UZ: Yomon
+RU: Плохо
+
+EN: Very poor
+UZ: Juda yomon
+RU: Очень плохо
+
+EN: Submit
+UZ: Yuborish
+RU: Отправить
+
+EN: Reset
+UZ: Tiklash
+RU: Сбросить
+
+EN: Apply
+UZ: Qoʻllash
+RU: Применить
+
+EN: Default
+UZ: Standart
+RU: По умолчанию
+
+EN: Custom
+UZ: Maxsus
+RU: Пользовательский
+
+EN: Advanced
+UZ: Kengaytirilgan
+RU: Расширенный
+
+EN: Basic
+UZ: Asosiy
+RU: Базовый
+
+EN: Changes saved
+UZ: Oʻzgarishlar saqlandi
+RU: Изменения сохранены
+
+EN: Unsaved changes
+UZ: Saqlanmagan oʻzgarishlar
+RU: Несохранённые изменения
+
+EN: Discard changes
+UZ: Oʻzgarishlarni bekor qilish
+RU: Отменить изменения
+
+EN: Save changes
+UZ: Oʻzgarishlarni saqlash
+RU: Сохранить изменения
+
+EN: Are you sure you want to leave?
+UZ: Rostdan ham chiqmoqchimisiz?
+RU: Вы уверены, что хотите выйти?
+
+EN: Leave page
+UZ: Sahifadan chiqish
+RU: Покинуть страницу
+
+EN: Stay on page
+UZ: Sahifada qolish
+RU: Остаться на странице
+
+EN: Welcome back
+UZ: Qaytganingiz bilan
+RU: С возвращением
+
+EN: Long time no see
+UZ: Koʻrishmaganimizga ancha boʻldi
+RU: Давно не виделись
+
+EN: What's new?
+UZ: Yangiliklar bormi?
+RU: Что нового?
+
+EN: Not bad
+UZ: Yomon emas
+RU: Неплохо
+
+EN: So-so
+UZ: Oʻrtacha
+RU: Так себе
+
+EN: Everything is fine
+UZ: Hammasi yaxshi
+RU: Всё хорошо
+
+EN: All good
+UZ: Hammasi joyida
+RU: Всё в порядке
+
+EN: Take your time
+UZ: Shoshilmang
+RU: Не торопитесь
+
+EN: Just a moment
+UZ: Bir daqiqa
+RU: Минутку
+
+EN: I'll be right back
+UZ: Hoziroq qaytaman
+RU: Я скоро вернусь
+
+EN: Sorry to keep you waiting
+UZ: Sizni kutdirganimiz uchun uzr
+RU: Извините за ожидание
+
+EN: Thank you for waiting
+UZ: Kutganingiz uchun rahmat
+RU: Спасибо за ожидание
+
+EN: No worries
+UZ: Hechqisi yoʻq
+RU: Не переживайте
+
+EN: It's okay
+UZ: Mayli
+RU: Всё нормально
+
+EN: Don't worry
+UZ: Xavotir olmang
+RU: Не волнуйтесь
+
+EN: Be careful
+UZ: Ehtiyot boʻling
+RU: Будьте осторожны
+
+EN: Danger
+UZ: Xavf
+RU: Опасность
+
+EN: Emergency
+UZ: Favqulodda holat
+RU: Чрезвычайная ситуация
+
+EN: Call ambulance
+UZ: Tez yordam chaqiring
+RU: Вызовите скорую
+
+EN: Call police
+UZ: Politsiyani chaqiring
+RU: Вызовите полицию
+
+EN: Fire
+UZ: Yongʻin
+RU: Пожар
+
+EN: Help!
+UZ: Yordam!
+RU: Помогите!
+
+EN: Lost and found
+UZ: Yoʻqolgan narsalar boʻlimi
+RU: Бюро находок
+
+EN: I lost my phone
+UZ: Telefonimni yoʻqotdim
+RU: Я потерял телефон
+
+EN: I found a wallet
+UZ: Hamyon topdim
+RU: Я нашёл кошелёк
+
+EN: Police
+UZ: Politsiya
+RU: Полиция
+
+EN: Ambulance
+UZ: Tez yordam
+RU: Скорая помощь
+
+EN: Emergency number
+UZ: Favqulodda raqam
+RU: Номер экстренной службы
+
+EN: Passport
+UZ: Pasport
+RU: Паспорт
+
+EN: Visa
+UZ: Viza
+RU: Виза
+
+EN: Boarding pass
+UZ: Bortga chiqish taloni
+RU: Посадочный талон
+
+EN: Departure
+UZ: Joʻnab ketish
+RU: Отправление
+
+EN: Arrival
+UZ: Yetib kelish
+RU: Прибытие
+
+EN: Delay
+UZ: Kechikish
+RU: Задержка
+
+EN: Canceled
+UZ: Bekor qilindi
+RU: Отменено
+
+EN: Platform
+UZ: Platforma
+RU: Платформа
+
+EN: Gate
+UZ: Darvoza
+RU: Выход на посадку
+
+EN: Seat
+UZ: Oʻrindiq
+RU: Место
+
+EN: Window seat
+UZ: Deraza yonidagi oʻrindiq
+RU: Место у окна
+
+EN: Aisle seat
+UZ: Yoʻlak yonidagi oʻrindiq
+RU: Место у прохода
+
+EN: Luggage
+UZ: Bagaj
+RU: Багаж
+
+EN: Baggage claim
+UZ: Bagaj olish
+RU: Выдача багажа
+
+EN: Customs
+UZ: Bojxona
+RU: Таможня
+
+EN: Border
+UZ: Chegara
+RU: Граница
+
+EN: Check-in
+UZ: Roʻyxatdan oʻtish
+RU: Регистрация
+
+EN: Check-out
+UZ: Chiqish
+RU: Выселение
+
+EN: Room
+UZ: Xona
+RU: Комната
+
+EN: Single room
+UZ: Bir kishilik xona
+RU: Одноместный номер
+
+EN: Double room
+UZ: Ikki kishilik xona
+RU: Двухместный номер
+
+EN: Breakfast
+UZ: Nonushta
+RU: Завтрак
+
+EN: Lunch
+UZ: Tushlik
+RU: Обед
+
+EN: Dinner
+UZ: Kechki ovqat
+RU: Ужин
+
+EN: Are you there?
+UZ: Siz bormisiz?
+RU: Вы здесь?
+
+EN: Can you hear me?
+UZ: Meni eshityapsizmi?
+RU: Вы меня слышите?
+
+EN: Can you see this?
+UZ: Buni koʻryapsizmi?
+RU: Вы это видите?
+
+EN: Please repeat
+UZ: Iltimos, takrorlang
+RU: Пожалуйста, повторите
+
+EN: Say again
+UZ: Yana bir bor ayting
+RU: Скажите ещё раз
+
+EN: Speak louder
+UZ: Balandroq gapiring
+RU: Говорите громче
+
+EN: Speak slower
+UZ: Sekinroq gapiring
+RU: Говорите медленнее
+
+EN: I don't understand
+UZ: Tushunmadim
+RU: Я не понимаю
+
+EN: Do you understand?
+UZ: Tushundingizmi?
+RU: Вы понимаете?
+
+EN: What does it mean?
+UZ: Bu nimani anglatadi?
+RU: Что это значит?
+
+EN: Translate
+UZ: Tarjima qilish
+RU: Перевести
+
+EN: Translation
+UZ: Tarjima
+RU: Перевод
+
+EN: Check
+UZ: Tekshirish
+RU: Проверить
+
+EN: Check again
+UZ: Qayta tekshiring
+RU: Проверьте ещё раз
+
+EN: Confirm your choice
+UZ: Tanlovingizni tasdiqlang
+RU: Подтвердите выбор
+
+EN: Choose from the list
+UZ: Roʻyxatdan tanlang
+RU: Выберите из списка
+
+EN: Select a category
+UZ: Kategoriyani tanlang
+RU: Выберите категорию
+
+EN: Enter text
+UZ: Matn kiriting
+RU: Введите текст
+
+EN: Enter number
+UZ: Raqam kiriting
+RU: Введите число
+
+EN: Enter date
+UZ: Sana kiriting
+RU: Введите дату
+
+EN: Enter time
+UZ: Vaqt kiriting
+RU: Введите время
+
+EN: Enter amount
+UZ: Summa kiriting
+RU: Введите сумму
+
+EN: Enter address
+UZ: Manzil kiriting
+RU: Введите адрес
+
+EN: Enter city
+UZ: Shahar kiriting
+RU: Введите город
+
+EN: Enter email
+UZ: Email kiriting
+RU: Введите email
+
+EN: Enter password
+UZ: Parol kiriting
+RU: Введите пароль
+
+EN: Enter username
+UZ: Foydalanuvchi nomini kiriting
+RU: Введите имя пользователя
+
+EN: Fill out the form
+UZ: Formani toʻldiring
+RU: Заполните форму
+
+EN: Form submitted
+UZ: Forma yuborildi
+RU: Форма отправлена
+
+EN: Form not submitted
+UZ: Forma yuborilmadi
+RU: Форма не отправлена
+
+EN: Please correct the errors
+UZ: Iltimos, xatolarni tuzating
+RU: Пожалуйста, исправьте ошибки
+
+EN: Check the fields
+UZ: Maydonlarni tekshiring
+RU: Проверьте поля
+
+EN: Minimum length
+UZ: Minimal uzunlik
+RU: Минимальная длина
+
+EN: Maximum length
+UZ: Maksimal uzunlik
+RU: Максимальная длина
+
+EN: Only letters
+UZ: Faqat harflar
+RU: Только буквы
+
+EN: Only numbers
+UZ: Faqat raqamlar
+RU: Только цифры
+
+EN: Letters and numbers
+UZ: Harflar va raqamlar
+RU: Буквы и цифры
+
+EN: Invalid format
+UZ: Format notoʻgʻri
+RU: Неверный формат
+
+EN: Already exists
+UZ: Allaqachon mavjud
+RU: Уже существует
+
+EN: Not available
+UZ: Mavjud emas
+RU: Недоступно
+
+EN: Available
+UZ: Mavjud
+RU: Доступно
+
+EN: Available now
+UZ: Hozir mavjud
+RU: Доступно сейчас
+
+EN: Coming later
+UZ: Keyinroq keladi
+RU: Появится позже
+
+EN: Not yet
+UZ: Hali emas
+RU: Ещё нет
+
+EN: Already
+UZ: Allaqachon
+RU: Уже
+
+EN: Just now
+UZ: Hozirgina
+RU: Только что
+
+EN: A moment ago
+UZ: Bir daqiqa oldin
+RU: Минуту назад
+
+EN: In a minute
+UZ: Bir daqiqadan keyin
+RU: Через минуту
+
+EN: In an hour
+UZ: Bir soatdan keyin
+RU: Через час
+
+EN: Tomorrow morning
+UZ: Ertaga ertalab
+RU: Завтра утром
+
+EN: Tomorrow evening
+UZ: Ertaga kechqurun
+RU: Завтра вечером
+
+EN: Yesterday morning
+UZ: Kecha ertalab
+RU: Вчера утром
+
+EN: Tonight
+UZ: Bugun kechqurun
+RU: Сегодня вечером
+
+EN: This morning
+UZ: Bugun ertalab
+RU: Сегодня утром
+
+EN: This afternoon
+UZ: Bugun tushdan keyin
+RU: Сегодня днём
+
+EN: This evening
+UZ: Bugun kechqurun
+RU: Сегодня вечером
+
+EN: Next month
+UZ: Keyingi oy
+RU: В следующем месяце
+
+EN: Last week
+UZ: Oʻtgan hafta
+RU: На прошлой неделе
+
+EN: Last month
+UZ: Oʻtgan oy
+RU: В прошлом месяце
+
+EN: Last year
+UZ: Oʻtgan yil
+RU: В прошлом году
+
+EN: Next year
+UZ: Keyingi yil
+RU: В следующем году
+
+EN: Weekend
+UZ: Dam olish kunlari
+RU: Выходные
+
+EN: Weekday
+UZ: Ish kuni
+RU: Будний день
+
+EN: Public holiday
+UZ: Rasmiy bayram
+RU: Государственный праздник
+
+EN: Birthday
+UZ: Tugʻilgan kun
+RU: День рождения
+
+EN: Anniversary
+UZ: Yubiley
+RU: Годовщина
+
+EN: Appointment
+UZ: Qabul vaqti
+RU: Приём
+
+EN: Reservation
+UZ: Bron
+RU: Бронирование
+
+EN: Book a table
+UZ: Stol band qilish
+RU: Забронировать столик
+
+EN: Book a room
+UZ: Xona band qilish
+RU: Забронировать номер
+
+EN: Reservation confirmed
+UZ: Bron tasdiqlandi
+RU: Бронирование подтверждено
+
+EN: Reservation canceled
+UZ: Bron bekor qilindi
+RU: Бронирование отменено
+
+EN: Order status
+UZ: Buyurtma holati
+RU: Статус заказа
+
+EN: Track order
+UZ: Buyurtmani kuzatish
+RU: Отследить заказ
+
+EN: Order number
+UZ: Buyurtma raqami
+RU: Номер заказа
+
+EN: Total
+UZ: Jami
+RU: Итого
+
+EN: Subtotal
+UZ: Oraliq summa
+RU: Подытог
+
+EN: Quantity
+UZ: Miqdor
+RU: Количество
+
+EN: Unit price
+UZ: Birlik narxi
+RU: Цена за единицу
+
+EN: Tax
+UZ: Soliq
+RU: Налог
+
+EN: Shipping cost
+UZ: Yetkazib berish narxi
+RU: Стоимость доставки
+
+EN: Address for delivery
+UZ: Yetkazib berish manzili
+RU: Адрес доставки
+
+EN: Delivery time
+UZ: Yetkazib berish vaqti
+RU: Время доставки
+
+EN: Express delivery
+UZ: Tezkor yetkazib berish
+RU: Экспресс-доставка
+
+EN: Pickup
+UZ: Oʻzingiz olib ketish
+RU: Самовывоз
+
+EN: Courier
+UZ: Kuryer
+RU: Курьер
+
+EN: Courier will contact you
+UZ: Kuryer siz bilan bogʻlanadi
+RU: Курьер свяжется с вами
+
+EN: Payment method
+UZ: Toʻlov usuli
+RU: Способ оплаты
+
+EN: Cash on delivery
+UZ: Yetkazib berishda naqd pul
+RU: Наличными при доставке
+
+EN: Pay online
+UZ: Onlayn toʻlash
+RU: Оплатить онлайн
+
+EN: Pay by card
+UZ: Karta orqali toʻlash
+RU: Оплатить картой
+
+EN: Payment details
+UZ: Toʻlov rekvizitlari
+RU: Реквизиты оплаты
+
+EN: Receipt
+UZ: Chek
+RU: Чек
+
+EN: Invoice
+UZ: Hisob-faktura
+RU: Счёт
+
+EN: Refund
+UZ: Pulni qaytarish
+RU: Возврат средств
+
+EN: Refund requested
+UZ: Pulni qaytarish soʻraldi
+RU: Запрошен возврат
+
+EN: Refund approved
+UZ: Pulni qaytarish tasdiqlandi
+RU: Возврат одобрен
+
+EN: Refund rejected
+UZ: Pulni qaytarish rad etildi
+RU: Возврат отклонён
+
+EN: Transaction
+UZ: Tranzaksiya
+RU: Транзакция
+
+EN: Transaction history
+UZ: Tranzaksiyalar tarixi
+RU: История транзакций
+
+EN: Receipt sent
+UZ: Chek yuborildi
+RU: Чек отправлен
+
+EN: Payment reminder
+UZ: Toʻlov eslatmasi
+RU: Напоминание об оплате
+
+EN: Unpaid
+UZ: Toʻlanmagan
+RU: Не оплачено
+
+EN: Paid
+UZ: Toʻlangan
+RU: Оплачено
+
+EN: Overdue
+UZ: Muddati oʻtgan
+RU: Просрочено
+
+EN: Due date
+UZ: Toʻlov muddati
+RU: Срок оплаты
+
+EN: Balance updated
+UZ: Balans yangilandi
+RU: Баланс обновлён
+
+EN: Insufficient balance
+UZ: Balans yetarli emas
+RU: Недостаточно средств
+
+EN: Add funds
+UZ: Mablagʻ qoʻshish
+RU: Пополнить средства
+
+EN: Withdraw
+UZ: Pul yechish
+RU: Вывести
+
+EN: Withdrawal
+UZ: Pul yechish
+RU: Вывод средств
+
+EN: Bonus received
+UZ: Bonus olindi
+RU: Бонус получен
+
+EN: Promo code
+UZ: Promo kod
+RU: Промокод
+
+EN: Apply promo code
+UZ: Promo kodni qoʻllash
+RU: Применить промокод
+
+EN: Promo code invalid
+UZ: Promo kod notoʻgʻri
+RU: Неверный промокод
+
+EN: Discount applied
+UZ: Chegirma qoʻllandi
+RU: Скидка применена
+
+EN: Discount expired
+UZ: Chegirma muddati tugadi
+RU: Скидка истекла
+
+EN: Coupon
+UZ: Kupon
+RU: Купон
+
+EN: Gift card
+UZ: Sovgʻa kartasi
+RU: Подарочная карта
+
+EN: Loyalty points
+UZ: Sodiqlik ballari
+RU: Баллы лояльности
+
+EN: Points earned
+UZ: Ballar yigʻildi
+RU: Баллы начислены
+
+EN: Redeem points
+UZ: Ballarni almashtirish
+RU: Обменять баллы
+
+EN: Referral link
+UZ: Taklif havolasi
+RU: Реферальная ссылка
+
+EN: Referral bonus
+UZ: Taklif bonusi
+RU: Реферальный бонус
+
+EN: Invite code
+UZ: Taklif kodi
+RU: Код приглашения
+
+EN: Copy invite code
+UZ: Taklif kodini nusxalash
+RU: Копировать код приглашения
+
+EN: Friend joined
+UZ: Doʻst qoʻshildi
+RU: Друг присоединился
+
+EN: Referral program
+UZ: Taklif dasturi
+RU: Реферальная программа
+
+EN: Admin panel
+UZ: Admin panel
+RU: Админ-панель
+
+EN: Admin commands
+UZ: Admin buyruqlari
+RU: Команды админа
+
+EN: Bot commands
+UZ: Bot buyruqlari
+RU: Команды бота
+
+EN: Command list
+UZ: Buyruqlar roʻyxati
+RU: Список команд
+
+EN: Start command
+UZ: Boshlash buyrugʻi
+RU: Команда старт
+
+EN: Help command
+UZ: Yordam buyrugʻi
+RU: Команда помощи
+
+EN: Broadcast
+UZ: Ommaviy xabar
+RU: Рассылка
+
+EN: Send broadcast
+UZ: Ommaviy xabar yuborish
+RU: Отправить рассылку
+
+EN: Broadcast sent
+UZ: Ommaviy xabar yuborildi
+RU: Рассылка отправлена
+
+EN: Broadcast failed
+UZ: Ommaviy xabar yuborilmadi
+RU: Рассылка не отправлена
+
+EN: Schedule broadcast
+UZ: Ommaviy xabarni rejalashtirish
+RU: Запланировать рассылку
+
+EN: Scheduled message
+UZ: Rejalashtirilgan xabar
+RU: Запланированное сообщение
+
+EN: Cancel broadcast
+UZ: Ommaviy xabarni bekor qilish
+RU: Отменить рассылку
+
+EN: User list
+UZ: Foydalanuvchilar roʻyxati
+RU: Список пользователей
+
+EN: User count
+UZ: Foydalanuvchilar soni
+RU: Количество пользователей
+
+EN: Active users
+UZ: Faol foydalanuvchilar
+RU: Активные пользователи
+
+EN: Inactive users
+UZ: Nofaol foydalanuvchilar
+RU: Неактивные пользователи
+
+EN: Ban user
+UZ: Foydalanuvchini ban qilish
+RU: Забанить пользователя
+
+EN: Unban user
+UZ: Foydalanuvchini bandan chiqarish
+RU: Разбанить пользователя
+
+EN: User banned
+UZ: Foydalanuvchi ban qilindi
+RU: Пользователь забанен
+
+EN: User unbanned
+UZ: Foydalanuvchi bandan chiqarildi
+RU: Пользователь разбанен
+
+EN: Warning issued
+UZ: Ogohlantirish berildi
+RU: Выдано предупреждение
+
+EN: First warning
+UZ: Birinchi ogohlantirish
+RU: Первое предупреждение
+
+EN: Final warning
+UZ: Oxirgi ogohlantirish
+RU: Последнее предупреждение
+
+EN: Reason
+UZ: Sabab
+RU: Причина
+
+EN: Specify reason
+UZ: Sababni koʻrsating
+RU: Укажите причину
+
+EN: Ban reason
+UZ: Ban sababi
+RU: Причина бана
+
+EN: Duration
+UZ: Davomiylik
+RU: Длительность
+
+EN: Temporary
+UZ: Vaqtinchalik
+RU: Временный
+
+EN: Permanent
+UZ: Doimiy
+RU: Постоянный
+
+EN: Role
+UZ: Rol
+RU: Роль
+
+EN: Assign role
+UZ: Rol berish
+RU: Назначить роль
+
+EN: Remove role
+UZ: Rolni olib tashlash
+RU: Снять роль
+
+EN: Moderator
+UZ: Moderator
+RU: Модератор
+
+EN: Owner
+UZ: Egasi
+RU: Владелец
+
+EN: Super admin
+UZ: Bosh admin
+RU: Супер-админ
+
+EN: Permissions
+UZ: Ruxsatlar
+RU: Разрешения
+
+EN: Grant permission
+UZ: Ruxsat berish
+RU: Выдать разрешение
+
+EN: Revoke permission
+UZ: Ruxsatni bekor qilish
+RU: Отозвать разрешение
+
+EN: Access level
+UZ: Kirish darajasi
+RU: Уровень доступа
+
+EN: Restricted
+UZ: Cheklangan
+RU: Ограничено
+
+EN: Ban list
+UZ: Ban roʻyxati
+RU: Список банов
+
+EN: Blacklist
+UZ: Qora roʻyxat
+RU: Чёрный список
+
+EN: Whitelist
+UZ: Oq roʻyxat
+RU: Белый список
+
+EN: Log
+UZ: Jurnal
+RU: Журнал
+
+EN: Activity log
+UZ: Faoliyat jurnali
+RU: Журнал активности
+
+EN: Audit
+UZ: Audit
+RU: Аудит
+
+EN: Backup
+UZ: Zaxira nusxa
+RU: Резервная копия
+
+EN: Restore
+UZ: Tiklash
+RU: Восстановить
+
+EN: Database
+UZ: Maʼlumotlar bazasi
+RU: База данных
+
+EN: Export
+UZ: Eksport
+RU: Экспорт
+
+EN: Import
+UZ: Import
+RU: Импорт
+
+EN: Statistics
+UZ: Statistika
+RU: Статистика
+
+EN: Daily statistics
+UZ: Kunlik statistika
+RU: Ежедневная статистика
+
+EN: Monthly report
+UZ: Oylik hisobot
+RU: Месячный отчёт
+
+EN: Download report
+UZ: Hisobotni yuklab olish
+RU: Скачать отчёт
+
+EN: Analytics
+UZ: Analitika
+RU: Аналитика
+
+EN: Growth
+UZ: Oʻsish
+RU: Рост
+
+EN: Decrease
+UZ: Kamayish
+RU: Снижение
+
+EN: Graph
+UZ: Grafik
+RU: График
+
+EN: Chart
+UZ: Diagramma
+RU: Диаграмма
+
+EN: Percentage
+UZ: Foiz
+RU: Процент
+
+EN: Average value
+UZ: Oʻrtacha qiymat
+RU: Среднее значение
+
+EN: Maximum
+UZ: Maksimum
+RU: Максимум
+
+EN: Minimum
+UZ: Minimum
+RU: Минимум
+
+EN: Total amount
+UZ: Umumiy summa
+RU: Общая сумма
+
+EN: Daily limit
+UZ: Kunlik limit
+RU: Дневной лимит
+
+EN: Limit exceeded
+UZ: Limit oshib ketdi
+RU: Лимит превышен
+
+EN: Rate limit
+UZ: Tezlik chegarasi
+RU: Ограничение скорости
+
+EN: Too many requests
+UZ: Juda koʻp soʻrov
+RU: Слишком много запросов
+
+EN: Try later
+UZ: Keyinroq urinib koʻring
+RU: Попробуйте позже
+
+EN: Go
+UZ: Bor
+RU: Иди
+
+EN: Come
+UZ: Kel
+RU: Приди
+
+EN: Run
+UZ: Yugur
+RU: Беги
+
+EN: Walk
+UZ: Yur
+RU: Иди пешком
+
+EN: Sit
+UZ: Oʻtir
+RU: Сядь
+
+EN: Stand
+UZ: Tur
+RU: Встань
+
+EN: Sleep
+UZ: Uxla
+RU: Спи
+
+EN: Wake up
+UZ: Uygʻon
+RU: Проснись
+
+EN: Eat
+UZ: Ye
+RU: Ешь
+
+EN: Drink
+UZ: Ich
+RU: Пей
+
+EN: Give
+UZ: Ber
+RU: Дай
+
+EN: Take
+UZ: Ol
+RU: Возьми
+
+EN: Put
+UZ: Qoʻy
+RU: Положи
+
+EN: Get
+UZ: Ol
+RU: Получи
+
+EN: Make
+UZ: Qil
+RU: Сделай
+
+EN: Do
+UZ: Qil
+RU: Сделай
+
+EN: Say
+UZ: Ayt
+RU: Скажи
+
+EN: Tell
+UZ: Ayt
+RU: Расскажи
+
+EN: Ask
+UZ: Soʻra
+RU: Спроси
+
+EN: See
+UZ: Koʻr
+RU: Увидь
+
+EN: Hear
+UZ: Eshit
+RU: Услышь
+
+EN: Feel
+UZ: His qil
+RU: Почувствуй
+
+EN: Touch
+UZ: Teg
+RU: Потрогай
+
+EN: Smell
+UZ: Hidla
+RU: Понюхай
+
+EN: Taste
+UZ: Tatib koʻr
+RU: Попробуй
+
+EN: Pay
+UZ: Toʻla
+RU: Заплати
+
+EN: Receive
+UZ: Qabul qil
+RU: Получи
+
+EN: Try
+UZ: Urin
+RU: Попробуй
+
+EN: Study
+UZ: Oʻqi
+RU: Учись
+
+EN: Learn
+UZ: Oʻrgan
+RU: Изучай
+
+EN: Teach
+UZ: Oʻqit
+RU: Учи
+
+EN: Play
+UZ: Oʻyna
+RU: Играй
+
+EN: Sing
+UZ: Kuyla
+RU: Пой
+
+EN: Dance
+UZ: Raqsga tush
+RU: Танцуй
+
+EN: Laugh
+UZ: Kul
+RU: Смейся
+
+EN: Cry
+UZ: Yigʻla
+RU: Плачь
+
+EN: Smile
+UZ: Jilmay
+RU: Улыбнись
+
+EN: Think
+UZ: Oʻyla
+RU: Думай
+
+EN: Know
+UZ: Bil
+RU: Знай
+
+EN: Remember
+UZ: Esla
+RU: Помни
+
+EN: Forget
+UZ: Unut
+RU: Забудь
+
+EN: Believe
+UZ: Ishoning
+RU: Верь
+
+EN: Wish
+UZ: Tilak qil
+RU: Пожелай
+
+EN: Want
+UZ: Xohla
+RU: Хочешь
+
+EN: Need
+UZ: Kerak
+RU: Нужно
+
+EN: Choose
+UZ: Tanla
+RU: Выбери
+
+EN: Change
+UZ: Oʻzgartir
+RU: Измени
+
+EN: Fix
+UZ: Tuzat
+RU: Исправь
+
+EN: Break
+UZ: Buz
+RU: Сломай
+
+EN: Build
+UZ: Qur
+RU: Построй
+
+EN: Create
+UZ: Yarat
+RU: Создай
+
+EN: Destroy
+UZ: Yoʻq qil
+RU: Уничтожь
+
+EN: Find
+UZ: Top
+RU: Найди
+
+EN: Lose
+UZ: Yoʻqot
+RU: Потеряй
+
+EN: Keep
+UZ: Saqla
+RU: Храни
+
+EN: Leave
+UZ: Qoldir
+RU: Оставь
+
+EN: Return
+UZ: Qayt
+RU: Вернись
+
+EN: Arrive
+UZ: Yetib kel
+RU: Прибудь
+
+EN: Depart
+UZ: Joʻna
+RU: Отправься
+
+EN: Enter
+UZ: Kir
+RU: Войди
+
+EN: Exit
+UZ: Chiq
+RU: Выйди
+
+EN: Push
+UZ: Itar
+RU: Толкни
+
+EN: Pull
+UZ: Tort
+RU: Тяни
+
+EN: Carry
+UZ: Koʻtar
+RU: Неси
+
+EN: Drop
+UZ: Tashla
+RU: Урони
+
+EN: Catch
+UZ: Ushla
+RU: Поймай
+
+EN: Throw
+UZ: Ot
+RU: Брось
+
+EN: Hold
+UZ: Ushla
+RU: Держи
+
+EN: Release
+UZ: Qoʻyib yubor
+RU: Отпусти
+
+EN: Fill
+UZ: Toʻldir
+RU: Наполни
+
+EN: Empty
+UZ: Boʻshat
+RU: Опустоши
+
+EN: Wash
+UZ: Yuv
+RU: Помой
+
+EN: Clean
+UZ: Tozala
+RU: Очисти
+
+EN: Cook
+UZ: Pishir
+RU: Приготовь
+
+EN: Boil
+UZ: Qaynat
+RU: Вскипяти
+
+EN: Fry
+UZ: Qovur
+RU: Пожарь
+
+EN: Bake
+UZ: Pishir
+RU: Испеки
+
+EN: Mix
+UZ: Aralashtir
+RU: Смешай
+
+EN: Pour
+UZ: Quy
+RU: Налей
+
+EN: Serve
+UZ: Tort
+RU: Подай
+
+EN: Order
+UZ: Buyurtma ber
+RU: Закажи
+
+EN: Reserve
+UZ: Band qil
+RU: Забронируй
+
+EN: Approve
+UZ: Maʼqulla
+RU: Одобри
+
+EN: Reject
+UZ: Rad et
+RU: Отклони
+
+EN: I
+UZ: Men
+RU: Я
+
+EN: You
+UZ: Siz
+RU: Вы
+
+EN: He
+UZ: U
+RU: Он
+
+EN: She
+UZ: U
+RU: Она
+
+EN: We
+UZ: Biz
+RU: Мы
+
+EN: They
+UZ: Ular
+RU: Они
+
+EN: This
+UZ: Bu
+RU: Это
+
+EN: That
+UZ: Ana u
+RU: То
+
+EN: Here
+UZ: Bu yerda
+RU: Здесь
+
+EN: There
+UZ: U yerda
+RU: Там
+
+EN: Where
+UZ: Qayerda
+RU: Где
+
+EN: Who
+UZ: Kim
+RU: Кто
+
+EN: What
+UZ: Nima
+RU: Что
+
+EN: Which
+UZ: Qaysi
+RU: Какой
+
+EN: How
+UZ: Qanday
+RU: Как
+
+EN: How many
+UZ: Nechta
+RU: Сколько
+
+EN: How much
+UZ: Qancha
+RU: Сколько
+
+EN: Why not
+UZ: Nega yoʻq
+RU: Почему нет
+
+EN: Because
+UZ: Chunki
+RU: Потому что
+
+EN: But
+UZ: Lekin
+RU: Но
+
+EN: And
+UZ: Va
+RU: И
+
+EN: Or
+UZ: Yoki
+RU: Или
+
+EN: With
+UZ: Bilan
+RU: С
+
+EN: Without you
+UZ: Sizsiz
+RU: Без вас
+
+EN: For
+UZ: Uchun
+RU: Для
+
+EN: From
+UZ: Dan
+RU: От
+
+EN: To
+UZ: Ga
+RU: К
+
+EN: In
+UZ: Ichida
+RU: В
+
+EN: On
+UZ: Ustida
+RU: На
+
+EN: Under
+UZ: Ostida
+RU: Под
+
+EN: Near
+UZ: Yonida
+RU: Рядом
+
+EN: Far
+UZ: Uzoq
+RU: Далеко
+
+EN: Before
+UZ: Oldin
+RU: До
+
+EN: After
+UZ: Keyin
+RU: После
+
+EN: Between
+UZ: Orasida
+RU: Между
+
+EN: Above
+UZ: Tepada
+RU: Над
+
+EN: Below
+UZ: Pastda
+RU: Под
+
+EN: Inside
+UZ: Ichkarida
+RU: Внутри
+
+EN: Outside
+UZ: Tashqarida
+RU: Снаружи
+
+EN: Together
+UZ: Birga
+RU: Вместе
+
+EN: Alone
+UZ: Yolgʻiz
+RU: Один
+
+EN: Again
+UZ: Yana
+RU: Снова
+
+EN: Also
+UZ: Ham
+RU: Также
+
+EN: Only
+UZ: Faqat
+RU: Только
+
+EN: Even
+UZ: Hatto
+RU: Даже
+
+EN: Almost
+UZ: Deyarli
+RU: Почти
+
+EN: Enough
+UZ: Yetarli
+RU: Достаточно
+
+EN: Too much
+UZ: Juda koʻp
+RU: Слишком много
+
+EN: A little
+UZ: Bir oz
+RU: Немного
+
+EN: A lot
+UZ: Koʻp
+RU: Много
+
+EN: All
+UZ: Hammasi
+RU: Все
+
+EN: Some
+UZ: Baʼzi
+RU: Некоторые
+
+EN: Many
+UZ: Koʻp
+RU: Многие
+
+EN: Few
+UZ: Oz
+RU: Мало
+
+EN: Each
+UZ: Har biri
+RU: Каждый
+
+EN: Every
+UZ: Har
+RU: Каждый
+
+EN: Both
+UZ: Ikkalasi
+RU: Оба
+
+EN: Either
+UZ: Yoki u
+RU: Либо
+
+EN: Neither
+UZ: Hech biri
+RU: Ни один
+
+EN: Another
+UZ: Boshqa
+RU: Другой
+
+EN: Same
+UZ: Bir xil
+RU: Такой же
+
+EN: Different
+UZ: Boshqacha
+RU: Другой
+
+EN: I would like to ask a question
+UZ: Men savol bermoqchiman
+RU: Я хотел бы задать вопрос
+
+EN: Could you please help me?
+UZ: Iltimos, menga yordam bera olasizmi?
+RU: Не могли бы вы мне помочь?
+
+EN: I am very grateful for your help
+UZ: Yordamingiz uchun juda minnatdorman
+RU: Я очень благодарен за вашу помощь
+
+EN: Please let me know if you need anything
+UZ: Agar biror narsa kerak boʻlsa, iltimos, menga xabar bering
+RU: Пожалуйста, дайте знать, если вам что-нибудь нужно
+
+EN: I will contact you as soon as possible
+UZ: Imkon qadar tezroq siz bilan bogʻlanaman
+RU: Я свяжусь с вами как можно скорее
+
+EN: Thank you for your patience and understanding
+UZ: Sabr va tushunishingiz uchun rahmat
+RU: Спасибо за ваше терпение и понимание
+
+EN: Please accept my sincere apologies
+UZ: Iltimos, samimiy uzr soʻrashimni qabul qiling
+RU: Пожалуйста, примите мои искренние извинения
+
+EN: I am sorry for the inconvenience
+UZ: Noqulaylik uchun uzr soʻrayman
+RU: Извините за неудобства
+
+EN: It was a pleasure working with you
+UZ: Siz bilan ishlash juda yoqimli boʻldi
+RU: Было приятно с вами работать
+
+EN: I look forward to hearing from you
+UZ: Sizdan xabar kutaman
+RU: С нетерпением жду вашего ответа
+
+EN: Please do not hesitate to contact us
+UZ: Iltimos, biz bilan bogʻlanishdan tortinmang
+RU: Пожалуйста, не стесняйтесь обращаться к нам
+
+EN: We appreciate your feedback and suggestions
+UZ: Fikr va takliflaringizni qadrlaymiz
+RU: Мы ценим ваши отзывы и предложения
+
+EN: Your request has been successfully processed
+UZ: Soʻrovingiz muvaffaqiyatli koʻrib chiqildi
+RU: Ваш запрос успешно обработан
+
+EN: Please check your email for further instructions
+UZ: Keyingi koʻrsatmalar uchun elektron pochtangizni tekshiring
+RU: Пожалуйста, проверьте свою электронную почту для дальнейших инструкций
+
+EN: The operation could not be completed
+UZ: Amalni bajarib boʻlmadi
+RU: Операцию не удалось завершить
+
+EN: Please try again after a few minutes
+UZ: Iltimos, bir necha daqiqadan soʻng qayta urinib koʻring
+RU: Пожалуйста, попробуйте снова через несколько минут
+
+EN: We are currently experiencing technical difficulties
+UZ: Hozirda texnik muammolarni boshdan kechirmoqdamiz
+RU: В настоящее время мы испытываем технические трудности
+
+EN: The service will be unavailable for maintenance
+UZ: Xizmat texnik ishlar sababli mavjud boʻlmaydi
+RU: Сервис будет недоступен из-за технического обслуживания
+
+EN: Please read the terms and conditions carefully
+UZ: Iltimos, shartlar va qoidalarni diqqat bilan oʻqing
+RU: Пожалуйста, внимательно прочитайте условия и положения
+
+EN: By continuing, you agree to our terms of service
+UZ: Davom etish orqali xizmat shartlarimizga rozilik bildirasiz
+RU: Продолжая, вы соглашаетесь с нашими условиями обслуживания
+
+EN: Your privacy is important to us
+UZ: Maxfiyligingiz biz uchun muhim
+RU: Ваша конфиденциальность важна для нас
+
+EN: We do not share your personal information with third parties
+UZ: Shaxsiy maʼlumotlaringizni uchinchi shaxslarga bermaymiz
+RU: Мы не передаём ваши личные данные третьим лицам
+
+EN: Please enter the verification code sent to your phone
+UZ: Telefoningizga yuborilgan tasdiqlash kodini kiriting
+RU: Введите код подтверждения, отправленный на ваш телефон
+
+EN: The verification code has expired
+UZ: Tasdiqlash kodining muddati tugadi
+RU: Срок действия кода подтверждения истёк
+
+EN: Your account has been successfully created
+UZ: Hisobingiz muvaffaqiyatli yaratildi
+RU: Ваш аккаунт успешно создан
+
+EN: Your password has been changed successfully
+UZ: Parolingiz muvaffaqiyatli oʻzgartirildi
+RU: Ваш пароль успешно изменён
+
+EN: You have been logged out of your account
+UZ: Hisobingizdan chiqdingiz
+RU: Вы вышли из своего аккаунта
+
+EN: Please log in to continue
+UZ: Davom etish uchun iltimos, kiring
+RU: Пожалуйста, войдите, чтобы продолжить
+
+EN: You do not have permission to perform this action
+UZ: Bu amalni bajarishga ruxsatingiz yoʻq
+RU: У вас нет разрешения на выполнение этого действия
+
+EN: This content is not available in your region
+UZ: Bu kontent sizning hududingizda mavjud emas
+RU: Этот контент недоступен в вашем регионе
+
+EN: The link has been copied to your clipboard
+UZ: Havola almashinuv buferingizga nusxalandi
+RU: Ссылка скопирована в буфер обмена
+
+EN: Please select at least one option
+UZ: Iltimos, kamida bitta variantni tanlang
+RU: Пожалуйста, выберите хотя бы один вариант
+
+EN: You can select multiple options
+UZ: Bir nechta variantni tanlashingiz mumkin
+RU: Вы можете выбрать несколько вариантов
+
+EN: Are you sure you want to proceed?
+UZ: Davom etmoqchimisiz?
+RU: Вы уверены, что хотите продолжить?
+
+EN: This action will permanently delete your data
+UZ: Bu amal maʼlumotlaringizni butunlay oʻchiradi
+RU: Это действие безвозвратно удалит ваши данные
+
+EN: Please wait while we process your request
+UZ: Soʻrovingizni koʻrib chiqayotganimizda iltimos, kuting
+RU: Пожалуйста, подождите, пока мы обрабатываем ваш запрос
+
+EN: Your order has been shipped
+UZ: Buyurtmangiz joʻnatildi
+RU: Ваш заказ отправлен
+
+EN: Your order is on the way
+UZ: Buyurtmangiz yoʻlda
+RU: Ваш заказ в пути
+
+EN: Your order has been delivered
+UZ: Buyurtmangiz yetkazildi
+RU: Ваш заказ доставлен
+
+EN: You can track your order using the link below
+UZ: Buyurtmangizni quyidagi havola orqali kuzatishingiz mumkin
+RU: Вы можете отследить заказ по ссылке ниже
+
+EN: The delivery address is incorrect
+UZ: Yetkazib berish manzili notoʻgʻri
+RU: Адрес доставки указан неверно
+
+EN: Please provide a valid phone number
+UZ: Iltimos, toʻgʻri telefon raqamini kiriting
+RU: Пожалуйста, укажите действительный номер телефона
+
+EN: We will deliver your order within 24 hours
+UZ: Buyurtmangizni 24 soat ichida yetkazib beramiz
+RU: Мы доставим ваш заказ в течение 24 часов
+
+EN: Free shipping is available for orders over a certain amount
+UZ: Muayyan summadan yuqori buyurtmalar uchun bepul yetkazib berish mavjud
+RU: Бесплатная доставка доступна для заказов на определённую сумму
+
+EN: The product is currently out of stock
+UZ: Mahsulot hozirda sotuvda yoʻq
+RU: Товар в настоящее время отсутствует в наличии
+
+EN: We will notify you when the product is back in stock
+UZ: Mahsulot yana sotuvga chiqqanda sizga xabar beramiz
+RU: Мы уведомим вас, когда товар снова появится в наличии
+
+EN: The price includes taxes and delivery
+UZ: Narx soliqlar va yetkazib berishni oʻz ichiga oladi
+RU: Цена включает налоги и доставку
+
+EN: The discount is valid until the end of the month
+UZ: Chegirma oy oxirigacha amal qiladi
+RU: Скидка действует до конца месяца
+
+EN: This offer is limited to one item per customer
+UZ: Bu taklif har bir mijoz uchun bitta mahsulot bilan cheklangan
+RU: Это предложение ограничено одним товаром на клиента
+
+EN: Please contact customer service for more information
+UZ: Qoʻshimcha maʼlumot uchun mijozlar xizmatiga murojaat qiling
+RU: Пожалуйста, свяжитесь со службой поддержки для получения дополнительной информации
+
+EN: Our support team is available 24/7
+UZ: Qoʻllab-quvvatlash jamoamiz 24/7 mavjud
+RU: Наша служба поддержки доступна 24/7
+
+EN: We usually respond within one business day
+UZ: Odatda bir ish kuni ichida javob beramiz
+RU: Обычно мы отвечаем в течение одного рабочего дня
+
+EN: Thank you for choosing our service
+UZ: Xizmatimizni tanlaganingiz uchun rahmat
+RU: Спасибо, что выбрали наш сервис
+
+EN: We hope to see you again
+UZ: Sizni yana koʻrishga umid qilamiz
+RU: Надеемся увидеть вас снова
+
+EN: Have a wonderful day
+UZ: Ajoyib kun tilaymiz
+RU: Желаем прекрасного дня
+
+EN: Wishing you all the best
+UZ: Sizga eng yaxshi tilaklar
+RU: Желаем вам всего наилучшего
+
+EN: Please accept our best wishes
+UZ: Eng yaxshi tilaklarimizni qabul qiling
+RU: Примите наши наилучшие пожелания
+
+EN: We are glad to have you with us
+UZ: Biz bilan ekaningizdan xursandmiz
+RU: Мы рады, что вы с нами
+
+EN: Thank you for being part of our community
+UZ: Jamoamizning bir qismi boʻlganingiz uchun rahmat
+RU: Спасибо, что вы часть нашего сообщества
+
+EN: Your contribution is highly appreciated
+UZ: Hissangiz juda qadrlanadi
+RU: Ваш вклад высоко ценится
+
+EN: Please follow the community guidelines
+UZ: Iltimos, jamoa qoidalariga amal qiling
+RU: Пожалуйста, соблюдайте правила сообщества
+
+EN: Any violation may result in a ban
+UZ: Har qanday qoidabuzarlik ban bilan yakunlanishi mumkin
+RU: Любое нарушение может привести к бану
+
+EN: If you have any questions, feel free to ask
+UZ: Savollaringiz boʻlsa, bemalol soʻrang
+RU: Если у вас есть вопросы, спрашивайте
+
+EN: We are here to help you
+UZ: Biz sizga yordam berish uchun shu yerdamiz
+RU: Мы здесь, чтобы помочь вам
+
+EN: Do not hesitate to reach out
+UZ: Murojaat qilishdan tortinmang
+RU: Не стесняйтесь обращаться
+
+EN: We value your opinion
+UZ: Fikringizni qadrlaymiz
+RU: Мы ценим ваше мнение
+
+EN: Your feedback helps us improve
+UZ: Fikringiz bizga yaxshilanishga yordam beradi
+RU: Ваш отзыв помогает нам улучшаться
+
+EN: Thank you for taking the time to complete the survey
+UZ: Soʻrovnomani toʻldirishga vaqt ajratganingiz uchun rahmat
+RU: Спасибо, что нашли время заполнить опрос
+
+EN: The survey will take approximately five minutes
+UZ: Soʻrovnoma taxminan besh daqiqa davom etadi
+RU: Опрос займёт примерно пять минут
+
+EN: Your responses are anonymous
+UZ: Javoblaringiz anonim
+RU: Ваши ответы анонимны
+
+EN: We appreciate your participation
+UZ: Ishtirokingizni qadrlaymiz
+RU: Мы ценим ваше участие
+
+EN: The event will take place next week
+UZ: Tadbir keyingi hafta boʻlib oʻtadi
+RU: Мероприятие состоится на следующей неделе
+
+EN: Please register in advance
+UZ: Iltimos, oldindan roʻyxatdan oʻting
+RU: Пожалуйста, зарегистрируйтесь заранее
+
+EN: Registration is required to attend
+UZ: Ishtirok etish uchun roʻyxatdan oʻtish talab qilinadi
+RU: Для участия требуется регистрация
+
+EN: The meeting has been postponed
+UZ: Uchrashuv kechiktirildi
+RU: Встреча перенесена
+
+EN: The meeting has been canceled
+UZ: Uchrashuv bekor qilindi
+RU: Встреча отменена
+
+EN: Please confirm your attendance
+UZ: Iltimos, ishtirokingizni tasdiqlang
+RU: Пожалуйста, подтвердите ваше участие
+
+EN: We look forward to seeing you there
+UZ: Sizni u yerda koʻrishga intiqamiz
+RU: Мы с нетерпением ждём встречи с вами
+
+EN: Thank you for your interest
+UZ: Qiziqishingiz uchun rahmat
+RU: Спасибо за ваш интерес
+
+EN: Please find the details below
+UZ: Tafsilotlar quyida keltirilgan
+RU: Подробности смотрите ниже
+
+EN: For more information, visit our website
+UZ: Qoʻshimcha maʼlumot uchun veb-saytimizga tashrif buyuring
+RU: Для получения дополнительной информации посетите наш сайт
+
+EN: Follow the link to learn more
+UZ: Batafsil maʼlumot uchun havolaga oʻting
+RU: Перейдите по ссылке, чтобы узнать больше
+
+EN: The link is valid for a limited time
+UZ: Havola cheklangan vaqt amal qiladi
+RU: Ссылка действительна ограниченное время
+
+EN: This page is currently under construction
+UZ: Bu sahifa hozirda qurilmoqda
+RU: Эта страница в настоящее время находится в разработке
+
+EN: Please check back later
+UZ: Iltimos, keyinroq qayta tekshiring
+RU: Пожалуйста, зайдите позже
+
+EN: The content has been updated
+UZ: Kontent yangilandi
+RU: Контент обновлён
+
+EN: New content will be added soon
+UZ: Tez orada yangi kontent qoʻshiladi
+RU: Новый контент будет добавлен скоро
+
+EN: Subscribe to receive updates
+UZ: Yangilanishlarni olish uchun obuna boʻling
+RU: Подпишитесь, чтобы получать обновления
+
+EN: You have successfully subscribed
+UZ: Muvaffaqiyatli obuna boʻldingiz
+RU: Вы успешно подписались
+
+EN: You have unsubscribed
+UZ: Obunani bekor qildingiz
+RU: Вы отписались
+
+EN: Manage your subscriptions
+UZ: Obunalaringizni boshqaring
+RU: Управляйте своими подписками
+
+EN: Notification preferences
+UZ: Bildirishnoma sozlamalari
+RU: Настройки уведомлений
+
+EN: You will receive notifications about new posts
+UZ: Yangi postlar haqida bildirishnomalar olasiz
+RU: Вы будете получать уведомления о новых публикациях
+
+EN: You can turn off notifications at any time
+UZ: Bildirishnomalarni istalgan vaqtda oʻchirib qoʻyishingiz mumkin
+RU: Вы можете отключить уведомления в любое время
+
+EN: Please allow notifications in your browser settings
+UZ: Iltimos, brauzer sozlamalarida bildirishnomalarga ruxsat bering
+RU: Пожалуйста, разрешите уведомления в настройках браузера
+
+EN: The notification has been sent
+UZ: Bildirishnoma yuborildi
+RU: Уведомление отправлено
+
+EN: You have a new message
+UZ: Sizda yangi xabar bor
+RU: У вас новое сообщение
+
+EN: You have a new notification
+UZ: Sizda yangi bildirishnoma bor
+RU: У вас новое уведомление
+
+EN: No new notifications
+UZ: Yangi bildirishnomalar yoʻq
+RU: Новых уведомлений нет
+
+EN: Mark all as read
+UZ: Hammasini oʻqilgan deb belgilash
+RU: Отметить все как прочитанные
+
+EN: Clear all notifications
+UZ: Barcha bildirishnomalarni tozalash
+RU: Очистить все уведомления
+
+EN: This message was deleted
+UZ: Bu xabar oʻchirildi
+RU: Это сообщение было удалено
+
+EN: This user is no longer available
+UZ: Bu foydalanuvchi endi mavjud emas
+RU: Этот пользователь больше недоступен
+
+EN: The account has been deactivated
+UZ: Hisob faolsizlantirildi
+RU: Аккаунт деактивирован
+
+EN: Reactivate account
+UZ: Hisobni qayta faollashtirish
+RU: Повторно активировать аккаунт
+
+EN: Delete account
+UZ: Hisobni oʻchirish
+RU: Удалить аккаунт
+
+EN: Are you sure you want to delete your account?
+UZ: Hisobingizni oʻchirmoqchimisiz?
+RU: Вы уверены, что хотите удалить аккаунт?
+
+EN: This will delete all your data permanently
+UZ: Bu barcha maʼlumotlaringizni butunlay oʻchiradi
+RU: Это безвозвратно удалит все ваши данные
+
+EN: Account deleted successfully
+UZ: Hisob muvaffaqiyatli oʻchirildi
+RU: Аккаунт успешно удалён
+
+EN: We are sorry to see you go
+UZ: Ketayotganingizdan afsusdamiz
+RU: Нам жаль, что вы уходите
+
+EN: We hope you come back soon
+UZ: Tez orada qaytishingizga umid qilamiz
+RU: Надеемся, вы скоро вернётесь
+
+EN: Thank you for being with us
+UZ: Biz bilan boʻlganingiz uchun rahmat
+RU: Спасибо, что были с нами
